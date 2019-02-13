@@ -20,7 +20,7 @@
 5. We will talk about basic git commands.
 
 ## Notes
-1. In every week one person would keep meeting notes, according to the order specified in the [participation](#Participants) part in this page. For using markdown, please check out [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+1. In every week one person would keep meeting notes, according to the order specified in the [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes) page. For using markdown, please check out [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 2. Our meeting notes will have a format of `Agenda-Notes-ActionItems` as in this page. Please, refer to this page for understanding this template structure.
 3. We created a [slack group](https://2019bouncmpe352group9.slack.com/), and sent invitation to each member, also created a `Assigment 1 Channel` for discussing assigment 1 details.
 4. We uploaded the assigment 1 description pdf to our repository
