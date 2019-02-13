@@ -12,8 +12,6 @@
 9. İREM UĞUZ
 10. AHMET GEDEMENLİ
 
----
-
 ## Agenda
 1. Meet with the group, get to know each other.
 2. Decide on a format for GitHub Wiki pages.
@@ -21,14 +19,10 @@
 4. Start GitHub Wiki pages and assign issues.
 5. We will talk about basic git commands.
 
----
-
 ## Notes
 1. In every week one person would keep meeting notes, according to the order specified in the [participation](#Participants) part in this page. For using markdown, please check out [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 2. Our meeting notes will have a format of `Agenda-Notes-ActionItems` as in this page. Please, refer to this page for understanding this template structure.
 3. We created a [slack group](https://2019bouncmpe352group9.slack.com/), and sent invitation to each member, also created a `Assigment 1 Channel` for discussing assigment 1 details. 
-
----
 
 ## Action Items
 1. Each person will look for at least one GitHub repository and document it in a new page, including explaining the parts they liked. Then, they'll give a reference to that page in the `Assigment 1` wiki page. Deadline for this action is 16 February 23.59
