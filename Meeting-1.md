@@ -1,7 +1,7 @@
 # Meeting 1 - 13 Feb 2019 17.00 - 18.00 ~ CMPE Lounge
 
 ## Participants
-1. HALİT ÖZSOY
+1. HALİT ÖZSOY (Today, Meeting notes are written by Halit)
 2. İBRAHİM CAN KAPLAN
 3. EGEMEN GÖL
 4. ARDA BARIŞ BUDAK
