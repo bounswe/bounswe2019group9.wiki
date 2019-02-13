@@ -5,6 +5,6 @@
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
-### Meeting Notes
+### [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
 * [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
 
