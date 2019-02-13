@@ -1,4 +1,4 @@
-# Meeting 1 - 13 Feb 2019 17.00 - 18.00 ~ CMPE Lounge
+# Meeting 1 - 13 Feb 2019 17.00 - 18.45 ~ CMPE Lounge
 
 ## Participants
 1. HALİT ÖZSOY (Today, Meeting notes are written by Halit)
