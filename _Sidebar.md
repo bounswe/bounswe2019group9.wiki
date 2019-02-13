@@ -5,6 +5,8 @@
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
+### [Team Communication Plan](https://github.com/bounswe/bounswe2019group9/wiki/Team-Communication-Plan)
+
 ### [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
 * [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
 
