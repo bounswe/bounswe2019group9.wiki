@@ -15,3 +15,4 @@ The details and our work for the assigment 1 will be entered here.
 5. [StockFish](https://github.com/bounswe/bounswe2019group9/wiki/StockFish)
 6. [spaCy](https://github.com/bounswe/bounswe2019group9/wiki/spaCy:-Industrial-strength-NLP)
 7. [simsCheckbox](https://github.com/bounswe/bounswe2019group9/wiki/simsCheckbox-jQuery-Plugin)
+8. [Audio Modem](https://github.com/bounswe/bounswe2019group9/wiki/Audio-Modem)
