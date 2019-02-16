@@ -7,6 +7,7 @@
 * [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
 * [Snowplow](https://github.com/bounswe/bounswe2019group9/wiki/Snowplow)
 * [Face Recognition](https://github.com/bounswe/bounswe2019group9/wiki/Face-Recognition)
+*[StockFish](https://github.com/bounswe/bounswe2019group9/wiki/StockFish)
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
