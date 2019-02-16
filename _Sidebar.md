@@ -6,6 +6,7 @@
 * [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
 * [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
 * [Snowplow](https://github.com/bounswe/bounswe2019group9/wiki/Snowplow)
+* [Face Recognitin](https://github.com/bounswe/bounswe2019group9/wiki/Face-Recognition)
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
