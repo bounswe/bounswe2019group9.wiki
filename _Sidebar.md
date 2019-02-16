@@ -11,6 +11,7 @@
 * [Audio Modem](https://github.com/bounswe/bounswe2019group9/wiki/Audio-Modem)
 * [spaCy](https://github.com/bounswe/bounswe2019group9/wiki/spaCy:-Industrial-strength-NLP)
 * [simsCheckbox](https://github.com/bounswe/bounswe2019group9/wiki/simsCheckbox-jQuery-Plugin)
+* [GCP-microservices-demo](https://github.com/bounswe/bounswe2019group9/wiki/GoogleCloudPlatform-microservices-demo)
 
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
