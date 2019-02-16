@@ -2,11 +2,11 @@
 
 |  Where | Who | Why | When|
 |:--------:|:--------:|:-------:|:---------|
-|[BM Lounge](#Weekly Meetings)| Every Member|Weekly meeting, create plans|TBA|
+|[BM Lounge](#weekly-meetings)| Every Member|Weekly meeting, create plans|TBA|
 |[Hangouts](#Hangouts)|Whoever needs to|When a member cannot attend the weekly meeting|When Needed|
-|Slack|Every Member|Regular Communication|Always|
-|Github|Every Member|Public Discussion|Always|
-|Whatsapp|Every Member|In emergency situations|Always| 
+|[Slack](#slack)|Every Member|Regular Communication|Always|
+|[Github](#github)|Every Member|Public Discussion|Always|
+|[Whatsapp](#whatsapp)|Every Member|In emergency situations|Always| 
 
 ## Details
 
