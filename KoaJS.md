@@ -40,3 +40,9 @@ Finally, after learning and getting used to it, one can make small servers in 30
 ## What I Like
 
 I love the benefits of using `koa.js` in my projects, but other than that; its website is [koajs.com](https://koajs.com/) a single page app leading directly to its api documentation which is always concise and what's needed, it has a [Wiki Page](https://github.com/koajs/koa/wiki), providing useful links and references to great modules & tutorials while still being extremly concise (you don't have to navigate from page to page to find where the resources links / documentation are). 
+
+## References
+
+* [KoaJS Website](https://koajs.com/)
+* [KoaJS GitHub Repository](https://github.com/koajs/koa)
+* [KoaJS GitHub Wiki](https://github.com/koajs/koa/wiki)
