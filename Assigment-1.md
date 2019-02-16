@@ -11,3 +11,4 @@ The details and our work for the assigment 1 will be entered here.
 1. [SampleRepository](#todoAddSampleRepositoryDocumentationPage)
 2. [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
 3. [Snowplow](https://github.com/bounswe/bounswe2019group9/wiki/Snowplow)
+4. [Face Recognition](https://github.com/bounswe/bounswe2019group9/wiki/Face-Recognition)
