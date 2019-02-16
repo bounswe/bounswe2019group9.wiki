@@ -36,3 +36,8 @@ After all, I've learned that once the messaging protocols are implemented in a n
 
 This repository provides a super quick-start to deploying a system using microservices and watching it work in live. It provides a general overview about Microservices Architecture in practice. Usua
 lly, it's hard to get understand how a big system works, but this repository provides an example system where you can inspect its work one microservice at a time, as well as how they work in combined. Finally, the sample system is not a small/half-finished sample project, but a fully functional distrubed system, so you get to have an idea about what an End-Product looks like. 
+
+## References
+* [microservices-demo GitHub Repository](https://github.com/GoogleCloudPlatform/microservices-demo)
+* [Hipster Shop Demo Server](http://frontend-external-static.default.svc.hipstershop.us-central1-b.microservices-demo-app.apps.kubernetes.tips/)
+* [Google Cloud Platform Website](https://cloud.google.com/)
