@@ -6,7 +6,7 @@ The details and our work for the assigment 1 will be entered here.
 
 ## Inspected Repositories
 
-1. [SampleRepository](#todoAddSampleRepositoryDocumentationPage)
+1. [Alphalens](https://github.com/bounswe/bounswe2019group9/wiki/Alphalens)
 2. [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
 3. [Snowplow](https://github.com/bounswe/bounswe2019group9/wiki/Snowplow)
 4. [Face Recognition](https://github.com/bounswe/bounswe2019group9/wiki/Face-Recognition)
@@ -16,3 +16,4 @@ The details and our work for the assigment 1 will be entered here.
 8. [Audio Modem](https://github.com/bounswe/bounswe2019group9/wiki/Audio-Modem)
 9. [GCP-microservices-demo](https://github.com/bounswe/bounswe2019group9/wiki/GoogleCloudPlatform-microservices-demo)
 10. [KoaJS](https://github.com/bounswe/bounswe2019group9/wiki/KoaJS)
+11. [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
