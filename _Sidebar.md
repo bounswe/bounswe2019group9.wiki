@@ -1,7 +1,6 @@
 ### [Home](https://github.com/bounswe/bounswe2019group9/wiki)
 
 ### [Assigment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-1)
-* [SampleRepository](#todoAddRepoDocumentPageLinks)
 * [Alphalens](https://github.com/bounswe/bounswe2019group9/wiki/Alphalens)
 * [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
 * [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
