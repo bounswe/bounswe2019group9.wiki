@@ -9,6 +9,8 @@
 * [Face Recognition](https://github.com/bounswe/bounswe2019group9/wiki/Face-Recognition)
 * [StockFish](https://github.com/bounswe/bounswe2019group9/wiki/StockFish)
 * [Audio Modem](https://github.com/bounswe/bounswe2019group9/wiki/Audio-Modem)
+* [spaCy](https://github.com/bounswe/bounswe2019group9/wiki/spaCy:-Industrial-strength-NLP)
+
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
@@ -16,4 +18,3 @@
 
 ### [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
 * [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
-
