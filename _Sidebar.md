@@ -8,6 +8,7 @@
 * [Snowplow](https://github.com/bounswe/bounswe2019group9/wiki/Snowplow)
 * [Face Recognition](https://github.com/bounswe/bounswe2019group9/wiki/Face-Recognition)
 * [StockFish](https://github.com/bounswe/bounswe2019group9/wiki/StockFish)
+* [Audio Modem](https://github.com/bounswe/bounswe2019group9/wiki/Audio-Modem)
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
