@@ -12,6 +12,7 @@
 * [simsCheckbox](https://github.com/bounswe/bounswe2019group9/wiki/simsCheckbox-jQuery-Plugin)
 * [GCP-microservices-demo](https://github.com/bounswe/bounswe2019group9/wiki/GoogleCloudPlatform-microservices-demo)
 * [KoaJS](https://github.com/bounswe/bounswe2019group9/wiki/KoaJS)
+* [Manim](https://github.com/3b1b/manim)
 
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
