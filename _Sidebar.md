@@ -13,6 +13,7 @@
 * [GCP-microservices-demo](https://github.com/bounswe/bounswe2019group9/wiki/GoogleCloudPlatform-microservices-demo)
 * [KoaJS](https://github.com/bounswe/bounswe2019group9/wiki/KoaJS)
 * [Manim](https://github.com/bounswe/bounswe2019group9/wiki/Manim)
+* [Spacemacs](https://github.com/syl20bnr/spacemacs)
 
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
