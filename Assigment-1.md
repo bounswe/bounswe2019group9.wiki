@@ -17,3 +17,4 @@ The details and our work for the assigment 1 will be entered here.
 9. [GCP-microservices-demo](https://github.com/bounswe/bounswe2019group9/wiki/GoogleCloudPlatform-microservices-demo)
 10. [KoaJS](https://github.com/bounswe/bounswe2019group9/wiki/KoaJS)
 11. [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
+12. [Spacemacs](https://github.com/bounswe/bounswe2019group9/wiki/Spacemacs)
