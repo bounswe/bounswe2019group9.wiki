@@ -2,7 +2,7 @@
 
 |  Where | Who | Why | When|
 |:--------:|:--------:|:-------:|:---------|
-|[BM Lounge](#weekly-meetings)| Every Member|Weekly meeting, create plans|TBA|
+|[BM Lounge](#weekly-meetings)| Every Member|Weekly meeting, create plans|On Thursdays at 19.00|
 |[Hangouts](#Hangouts)|Whoever needs to|When a member cannot attend the weekly meeting|When Needed|
 |[Slack](#slack)|Every Member|Regular Communication|Always|
 |[Github](#github)|Every Member|Public Discussion|Always|
