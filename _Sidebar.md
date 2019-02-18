@@ -1,5 +1,8 @@
 ### [Home](https://github.com/bounswe/bounswe2019group9/wiki)
 
+### [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
+* [Summary attempt](https://github.com/bounswe/bounswe2019group9/wiki/Summary-Attempt)
+
 ### [Assigment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-1)
 * [Alphalens](https://github.com/bounswe/bounswe2019group9/wiki/Alphalens)
 * [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
