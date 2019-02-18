@@ -1,4 +1,4 @@
-## Summary Attempt, Beware of errors!
+## Beware of errors!
 Environment for language learners and experts to collaborate in a single platform.
 Many languages
 
