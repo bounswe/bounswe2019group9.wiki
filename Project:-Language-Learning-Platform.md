@@ -1,0 +1,1 @@
+[Summary attempt](https://github.com/bounswe/bounswe2019group9/wiki/Summary-Attempt) document, may contain translation errors. 
