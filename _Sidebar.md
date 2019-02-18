@@ -25,3 +25,4 @@
 
 ### [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
 * [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
+* [Meeting 2](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-2)
