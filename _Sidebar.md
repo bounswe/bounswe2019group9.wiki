@@ -18,6 +18,8 @@
 * [Manim](https://github.com/bounswe/bounswe2019group9/wiki/Manim)
 * [Spacemacs](https://github.com/syl20bnr/spacemacs)
 
+### Team Members
+* [Egemen Göl](https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l)
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
