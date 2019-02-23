@@ -23,6 +23,8 @@
 * [Egemen Göl](https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l)
 * [Ahmet Gedemenli](https://github.com/bounswe/bounswe2019group9/wiki/Ahmet-Gedemenli)
 * [İrem Uğuz](https://github.com/bounswe/bounswe2019group9/wiki/Irem-Uguz)
+* [Gamze Gülbahar](https://github.com/bounswe/bounswe2019group9/wiki/Gamze-Gülbahar)
+
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
