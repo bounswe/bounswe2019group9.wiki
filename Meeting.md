@@ -1,4 +1,4 @@
-# Meeting 3 - 26 Feb 2019 19.00 - 20.50 ~ CMPE Lounge
+# Meeting 3 - 26 Feb 2019 19.00 ~ CMPE Lounge
 
 ## Participants
 1. 
