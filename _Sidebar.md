@@ -26,6 +26,7 @@
 * [İrem Uğuz](https://github.com/bounswe/bounswe2019group9/wiki/Irem-Uguz)
 * [Gamze Gülbahar](https://github.com/bounswe/bounswe2019group9/wiki/Gamze-Gülbahar)
 * [Halit Özsoy](https://github.com/bounswe/bounswe2019group9/wiki/Halit-%C3%96zsoy)
+* [İbrahim Can Kaplan](https://github.com/bounswe/bounswe2019group9/wiki/İbrahim-Can-Kaplan)
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
