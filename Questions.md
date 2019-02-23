@@ -17,7 +17,7 @@
 13. Wİll there be any requirements to communicate with another user?
 14. Is there a specific design choice for the user interface mentioned in the stats page?
 15. How many experts will review the content suggested by users?
-16. Should all the experts approve the suggestion in order for it to get uploaded?
+16. Should all the experts approve the suggestion for it to get uploaded?
 17. Should non-expert users also have ratings?
 18. Are tags provided within the system content? 
 19. Can experts add new tags for the search tab?
