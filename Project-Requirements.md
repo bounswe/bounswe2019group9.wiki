@@ -1,6 +1,5 @@
 # Requirements 
 ***
-## Glossary 
 
 ## 1.Functional Requirements 
 ### 1.1.User Requirements
@@ -95,3 +94,6 @@
 
 ### 2.3. Accessibility
 - 2.3.1. The system should be accessible anytime and anywhere.
+
+
+## Glossary 
