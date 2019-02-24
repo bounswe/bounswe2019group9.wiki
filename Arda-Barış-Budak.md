@@ -1,4 +1,4 @@
- I am second year undergrad Computer Engineering student at Bogazici University.
+ I am a second year undergrad Computer Engineering student at Bogazici University.
 
  You can reach me via:
 * [GitHub](https://github.com/ArdaBar)
