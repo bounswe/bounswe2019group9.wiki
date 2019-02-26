@@ -3,9 +3,9 @@
 ## Participants
 1. HALİT ÖZSOY (Today, Meeting notes are written by Halit)
 2. İBRAHİM CAN KAPLAN
-3. EGEMEN GÖL
+3. EMİRHAN YASİN ÇETİN
 4. ARDA BARIŞ BUDAK
-5. EMİRHAN YASİN ÇETİN
+5. EGEMEN GÖL
 6. BURHAN CAN AKKUŞ
 7. ALİ RAMAZAN MERT
 8. GAMZE GÜLBAHAR
