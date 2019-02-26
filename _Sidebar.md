@@ -1,5 +1,9 @@
 ### [Home](https://github.com/bounswe/bounswe2019group9/wiki)
 
+### [Assigment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-3)
+
+### [Assigment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-2)
+
 ### [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
 * [Summary attempt](https://github.com/bounswe/bounswe2019group9/wiki/Summary-Attempt)
 * [Questions(19.02.2019)](https://github.com/bounswe/bounswe2019group9/wiki/Questions)
