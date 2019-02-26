@@ -29,8 +29,10 @@
 6. After this week, Ali will be responsible for creating issues and managing them. Also İrem will be responsible for creating agenda and notifying everybody to contribute.
 
 ## Action Items
-1. Each member will create personal wiki pages until 23.02.2019 @23.59
-2. Gamze will edit the project requirements and create the final draft until 23.02.2019 @23.59.
-3. Burhan will be edit the questions and create the final draft until 23.02.2019 @23.59.
-4. After this week, İrem will be responsible person for agenda creation and notifying group members to contribute to it.
-5. After this week, Ali will be responsible person for creating and managing issues.
+|  No. | Who | What | Deadline|
+|:--------:|:--------:|:-------:|:---------|
+|1|Every Member|Create personal wiki pages |23.02.2019 @23.59|
+|2|Gamze|Edit the project requirements and create the final draft|23.02.2019 @23.59|
+|3|Burhan|Edit the questions and create the final draft|23.02.2019 @23.59|
+|4|İrem|Agenda creation and notifying group members to contribute to it|Every week after this week|
+|5|Ali|Creating and managing issues|Every week after this week| 
