@@ -28,8 +28,10 @@
 6. Created a communication plan. 
 
 ## Action Items
-1. Each person will look for at least one GitHub repository and document it in a new page, including explaining the parts they liked. Then, they'll give a reference to that page in the `Assigment 1` wiki page. Deadline for this action is 16 February 23.59
-2. Egemen and Ali will open a Doodle until 13 February 23.59 for determining a weekly meeting time.
-3. After, the doodle is opened, everyone will fill it until 16 February 23.59.
-4. Irem will add detailed explanation of selected channels in the communication plan until 17 February 23.59
-5. When the assigment 2 is ready, a discussion about the agenda for the next meeting will be held on slack.
+|  No. | Who | What | Deadline|
+|:--------:|:--------:|:-------:|:---------|
+|1| Every Member|Look for at least one GitHub repository and document it in a new page, including explaining the parts they liked. Then, give a reference to that page in the `Assigment 1` wiki page. |16 February 23.59|
+|2|Egemen and Ali| Open a Doodle to determine weekly meeting time|13 February 23.59|
+|3|Every Member|Fill the Doodle|16 February 23.59|
+|4|Irem|Add detailed explanation of selected channels in the communication plan|17 February 23.59|
+|5|Every Member|Discussion about the agenda for the next meeting on Slack|When Assignment 2 is ready| 
