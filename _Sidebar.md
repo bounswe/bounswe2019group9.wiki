@@ -30,6 +30,7 @@
 * [Arda Barış Budak](https://github.com/bounswe/bounswe2019group9/wiki/Arda-Bar%C4%B1%C5%9F-Budak)
 * [Ali Ramazan Mert](https://github.com/bounswe/bounswe2019group9/wiki/Ali-Ramazan-Mert)
 * [Emirhan Yasin Cetin](https://github.com/bounswe/bounswe2019group9/wiki/Emirhan-Yasin-Cetin)
+* [Burhan Can Akkuş](https://github.com/bounswe/bounswe2019group9/wiki/Burhan-Can-Akku%C5%9F)
 
 
 ### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
