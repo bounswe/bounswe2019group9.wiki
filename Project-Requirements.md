@@ -26,6 +26,8 @@
          - 1.1.3.1.2.4. Experts should be labeled by their level of expertise.
          - 1.1.3.1.2.5. Experts should give feedback to users about their writings.
          - 1.1.3.1.2.6. Experts shall verify the materials uploaded by learners, and decide to accept or reject.
+         - 1.1.3.1.2.7. Experts can rate and comment on each other.
+
 
     - **1.1.3.1.3. Communication**
          - 1.1.2.3.1. Learners and experts shall have a messaging channel.
@@ -74,12 +76,8 @@
     - 1.2.7.1. There shall be a basic search system through keywords.
     - 1.2.7.2. There shall be an advanced search system on topic, difficulty, scope, tag  and type.
 
-* **1.2.8.Tracking**  
-    - 1.2.8.1. A tracking system should exist so that learners can see the progress of their learning.
-    - 1.2.8.2. Completed exercises, average grade and achievements for each language should be shown in the tracking system. 
-
-* **1.2.9.Interface**
-    - 1.2.9.1. The system should implement a user friendly interface.
+* **1.2.8.Interface**
+    - 1.2.8.1. The system should implement a user friendly interface.
 
 ## 2. Non-Functional Requirements
 
