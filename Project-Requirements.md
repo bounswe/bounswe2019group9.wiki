@@ -1,82 +1,61 @@
+ 
 # Requirements 
 ***
 
-## 1.Functional Requirements 
-### 1.1.User Requirements
+## 1. Functional Requirements 
+### 1.1. User Requirements
 
-* **1.1.1.Sign-Up**
+  * **1.1.1. Users**
+    - 1.1.1.1. There will be three types of users.
+    - **1.1.1.1.1. Guests**
+      - 1.1.1.1.1.1. Guest users can access a selected number of resources before being prompted for registering.
+    - **1.1.1.1.2. Registered Users**
+      - 1.1.1.1.2.1. These users should access to materials anytime and anywhere.
+      - 1.1.1.1.2.2. The users who want to start from higher level, shall take a proficiency exam.
+      - 1.1.1.1.2.3. After every question, the users shall be able to see the correct answer.
+      - 1.1.1.1.2.4. Users shall be able to send their essays to other users for grading. Grading includes feedback as well as grade.
+      - 1.1.1.1.2.5. If two users interact, they shall be able to rate and comment on each other.
+      - 1.1.1.1.2.6. Users shall be able to see the progress of their learning such as completed exercises, grade achievements for each language.
+      - 1.1.1.1.2.7. Users should be able to upload their suggestion of some learning materials, with suggested tags included.
+      - 1.1.1.1.2.8. Users can declare themselves experts on any number of languages.
+      - 1.1.1.1.2.9. Users can report inappropriate behaviours and sensitive content.
 
-* **1.1.2.Login** 
+    - **1.1.1.1.3. Administrators**
+      - 1.1.1.1.3.1. Administators shall handle reports and take necessary actions.
+      - 1.1.1.1.3.2. Oversees the acception of suggested tags in any content.
 
-* **1.1.3.Users**
-    - 1.1.3.1. There will be two types of users.
-    - **1.1.3.1.1. Learners**
-         - 1.1.3.1.1.1. Learners should access to materials anytime and anywhere.
-         - 1.1.3.1.1.2. Learners shall take a proficiency exam upon registration.
-         - 1.1.3.1.1.3. Learners should be able to see the right answers of their assignments or exams.
-         - 1.1.3.1.1.4. Learners should consult to an expert for the writing part.
-         - 1.1.3.1.1.5. Learners will be able to see the progress of their learning such as completed exercises, average grade and achievements for each language.    
-         - 1.1.3.1.1.6. Learners should be able to upload learning materials for verification.
+  * **1.1.2. Communication**
+    - 1.1.2.1. Users shall be able to communicate over a messaging channel.
+      - 1.1.2.1.1. Two users can use the messaging service if and only if one sends a request for communication and the other one accepts.
 
-    -  **1.1.3.1.2. Experts**
-
-         - 1.1.3.1.2.1. Experts should access to materials anytime and anywhere.
-         - 1.1.3.1.2.2. Experts should have their own ratings and comments.
-         - 1.1.3.1.2.3. Experts can rate and comment on each other.
-         - 1.1.3.1.2.4. Experts should be labeled by their level of expertise.
-         - 1.1.3.1.2.5. Experts should give feedback to users about their writings.
-         - 1.1.3.1.2.6. Experts shall verify the materials uploaded by learners, and decide to accept or reject.
-         - 1.1.3.1.2.7. Experts can rate and comment on each other.
-
-
-    - **1.1.3.1.3. Communication**
-         - 1.1.2.3.1. Learners and experts shall have a messaging channel.
-         - 1.1.2.3.2.
-
-    - **1.1.3.1.4. Rating and Rewievs**
- 
-         - 1.1.2.4.1. A rating system and comment option will be offered to both experts and learners.
-         - 1.1.2.4.2.
-
-* **1.1.4.Guests**
-
-* **1.1.5.Learning Materials**
-    - 1.1.5.1. There should be learning materials in different languages.
-    - 1.1.5.2. The learning materials should be mapped into 5 different categories; which are listening, reading, grammar, vocabulary and writing.
-    - 1.1.5.3. The materials uploaded by learners can be shown in the system after the verification.
-
-* **1.1.6.Assignments and Exams**
-    - 1.1.6.1. Listening, reading, grammar and vocabulary parts of assignments or exams will be graded automatically. 
-    - 1.1.6.2. Writing assignments or exams will be evaluated by an expert.
-    - 1.1.6.3. The right answers will be shown to the learner by the program.
-
-### 1.2.System Requirements
-
-* **1.2.1.Languages**
-    - 1.2.1.1. The system will supply materials in multiple languages.
-
-* **1.2.2.Recommendation**
-    - 1.2.2.1. The system should recommend an expert to the user.
-
-* **1.2.3.Annotation**
-    - 1.2.3.1. The system shall support the <a href="https://www.w3.org/TR/annotation-model/">W3C Web Annotation Data Model</a>.
-
-* **1.2.4.Messaging**
-    - 1.2.3.1. A messaging system shall be offered to both experts and learners.
-
-* **1.2.5.Rating**
-    - 1.2.5.1. A rating system and comment option will be offered to both experts and learners.
-
-* **1.2.6.Contribution**
-    - 1.2.6.1. Learning materials should be able to upload for verification by the learners.
-    - 1.2.6.2. The materials uploaded by learners shall be accepted of rejected based on the verification of an expert.
-
-* **1.2.7.Searching** 
-    - 1.2.7.1. There shall be a basic search system through keywords.
-    - 1.2.7.2. There shall be an advanced search system on topic, difficulty, scope, tag  and type.
-
-* **1.2.8.Interface**
-    - 1.2.8.1. The system should implement a user friendly interface.
+### 1.2. System Requirements
+  * **1.2.1. Learning Materials**
+    - 1.2.1.1. There should be learning materials in different languages.
+    - 1.2.1.2. The learning materials should be mapped into 5 different categories: listening, reading, grammar, vocabulary and writing.
+    - 1.2.1.3. The materials uploaded by users exist in the system after verification.
+  * **1.2.2. Assignments and Exams**
+    - 1.2.2.1. Listening, reading, grammar and vocabulary categories of assignments or exams will be graded automatically by the system. 
+    - 1.2.2.2. A user should be able to pick the person who shall grade the writing assignment.
+    - 1.2.2.3. System provides the answers after every question in exercises.
+  * **1.2.3. Languages**
+    - 1.2.3.1. The system shall support multiple languages.
+  * **1.2.4. Recommendation**
+    - 1.2.4.1. For grading writing assignments, the system shall recommend a selection of users.
+      - 1.2.4.1.1. When tags of the writing assignment and the interest areas of a user who is able to evaluate the essay are similar, the system recommends that user for grading.
+  * **1.2.5. Annotation**
+    - 1.2.5.1. The system shall allow the annotation of both text and image content.
+    - 1.2.5.2. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
+  * **1.2.6. Rating**
+    - 1.2.6.1. The system shall only support rating and commentation between interacting users.
+  * **1.2.7. Contribution**
+    - 1.2.7.1. New earning materials should be suggested by the users who upload their suggested materials.
+  * **1.2.8. Searching**
+    - 1.2.8.1 The system shall support two types of search: basic and advanced.
+    - 1.2.8.1.1. Basic search only uses keywords for searching.
+    - 1.2.8.1.2. Advanced search shall filter the content by topic, difficulty, scope, tag and type.
+  * **1.2.9. Tagging**
+    - 1.2.9.1 The system should provide a set of tags with every content which informs the user about the topics that discussed.
+    - 1.2.9.2 The tags should be able to be suggested to be altered by the users, administrators shall verify the suggested tags.
 
 ## 2. Non-Functional Requirements
 
@@ -88,9 +67,5 @@
 - 2.2.1. Project shall be available on both Android and Web platform. 
 - 2.2.2. The application should be deployable on a manually configurable remote server.
 
-
 ### 2.3. Accessibility
 - 2.3.1. The system should be accessible anytime and anywhere.
-
-
-## Glossary 
