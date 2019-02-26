@@ -1,7 +1,7 @@
 
 ### :house: [Home](https://github.com/bounswe/bounswe2019group9/wiki)
 
-### [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
+### :earth_americas: [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
 * [Summary attempt](https://github.com/bounswe/bounswe2019group9/wiki/Summary-Attempt)
 * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
 
