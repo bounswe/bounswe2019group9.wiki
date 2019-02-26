@@ -8,11 +8,11 @@
 
 ## Assigments
 
-### [Assigment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-3)
+* ### [Assigment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-3)
 
-### [Assigment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-2)
+* ### [Assigment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-2)
 
-### [Assigment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-1)
+* ### [Assigment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-1)
 	* [Alphalens](https://github.com/bounswe/bounswe2019group9/wiki/Alphalens)
 	* [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
 	* [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
