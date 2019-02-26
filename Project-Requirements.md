@@ -105,7 +105,7 @@
 - 2.3.1. The system should be accessible anytime and anywhere.
 
 
-## Change Log
+# Change Log
 
 ### 26 February 2018
  * Added Glossary
