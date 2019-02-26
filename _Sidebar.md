@@ -11,6 +11,7 @@
 
 * ### [Assigment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-2)
 	* [Questions(19.02.2019)](https://github.com/bounswe/bounswe2019group9/wiki/Questions)
+        * [Customer Meeting I (26.02.2019)](https://github.com/bounswe/bounswe2019group9/wiki/Customer-Meeting-1)
 
 * ### [Assigment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-1)
 	* [Alphalens](https://github.com/bounswe/bounswe2019group9/wiki/Alphalens)
