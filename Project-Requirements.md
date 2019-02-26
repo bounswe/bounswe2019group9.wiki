@@ -66,7 +66,6 @@
 
 * **1.2.5.Rating**
     - 1.2.5.1. A rating system and comment option will be offered to both experts and learners.
-    - 1.2.5.2. Experts can rate and comment on each other.
 
 * **1.2.6.Contribution**
     - 1.2.6.1. Learning materials should be able to upload for verification by the learners.
