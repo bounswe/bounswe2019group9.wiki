@@ -1,11 +1,11 @@
 
-### [Home](https://github.com/bounswe/bounswe2019group9/wiki)
+### :house: [Home](https://github.com/bounswe/bounswe2019group9/wiki)
 
 ### [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
 * [Summary attempt](https://github.com/bounswe/bounswe2019group9/wiki/Summary-Attempt)
 * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
 
-## Assigments
+## :page_with_curl: Assigments
 
 * ### [Assigment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-3)
 
@@ -28,7 +28,7 @@
 	* [Manim](https://github.com/bounswe/bounswe2019group9/wiki/Manim)
 	* [Spacemacs](https://github.com/syl20bnr/spacemacs)
 
-### Team Members
+### :dancers: Team Members
 * [Egemen Göl](https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l)
 * [Ahmet Gedemenli](https://github.com/bounswe/bounswe2019group9/wiki/Ahmet-Gedemenli)
 * [İrem Uğuz](https://github.com/bounswe/bounswe2019group9/wiki/Irem-Uguz)
@@ -41,11 +41,11 @@
 * [Burhan Can Akkuş](https://github.com/bounswe/bounswe2019group9/wiki/Burhan-Can-Akku%C5%9F)
 
 
-### [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
+### :books: [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
-### [Team Communication Plan](https://github.com/bounswe/bounswe2019group9/wiki/Team-Communication-Plan)
+### :telephone_receiver: [Team Communication Plan](https://github.com/bounswe/bounswe2019group9/wiki/Team-Communication-Plan)
 
-### [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
+### :notebook_with_decorative_cover: [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
 * [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
 * [Meeting 2](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-2)
 * [Meeting 3](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-3)
