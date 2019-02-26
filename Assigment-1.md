@@ -1,4 +1,4 @@
-Project Definition can be found in [here](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assignments/Assignment1.pdf)
+Project Definition can be found in [here](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Assignment1.pdf)
 
 The details and our work for the assigment 1 will be entered here.
 
