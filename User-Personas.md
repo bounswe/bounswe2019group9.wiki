@@ -10,4 +10,15 @@
 Aslı is a 20-year-old university student at Bogazici University. French was the second language that is taught in her high school and she really enjoyed French till then. When she started university, because of her schedule she couldn't take the French class and be very disappointed about it. She couldn't afford to go to a private course for the language as they were quite expensive in Istanbul. She thinks that without practice, it is easy to forget about a language and lose your fluency and she doesn't want that to happen to her as she loves learning French. She thinks that she is on level B2 thanks to her high school education but there is a possibility of decreasing because she couldn't study French during her summer holiday. Until the next semester that she can take an official course, she wants to keep improving herself in French. She thinks her weakest area is vocabulary as she finds it hard to memorise things. Also, she wants to improve her daily French skills as she wants to do Erasmus in France and thinks that it is important to improve her life there.
 
 ### Acceptance Criteria
-1. 
+1. Requirement 1.1.3.2.1
+2. Requirements 1.2.1.1 and 1.2.3.1 and 1.1.1.1.2.1
+3. Requirement 1.2.1.2
+4. Requirement 1.1.1.1.2.6
+5. Requirements 1.1.1.1.2.3 and 1.2.2.1 and 1.2.2.3
+6. Requirements 1.1.1.1.2.3 and 1.2.2.1 and 1.2.2.3
+7. Requirement 1.2.8.1
+8. Requirement 1.2.8.1.2
+9. Requirement 1.2.9.1
+10. Requirements 1.2.1.1 and 1.2.1.1
+11. Requirements 1.2.1.1 and 1.2.1.1
+12. Requirements 1.1.1.1.2.6
