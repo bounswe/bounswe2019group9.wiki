@@ -55,12 +55,23 @@
       - 1.1.1.1.2.9. Users can report inappropriate behaviours and sensitive content.
 
     - **1.1.1.1.3. Administrators**
-      - 1.1.1.1.3.1. Administators shall handle reports and take necessary actions.
+      - 1.1.1.1.3.1. Administrators shall handle reports and take necessary actions.
       - 1.1.1.1.3.2. Oversees the acception of suggested tags in any content.
 
   * **1.1.2. Communication**
     - 1.1.2.1. Users shall be able to communicate over a messaging channel.
       - 1.1.2.1.1. Two users can use the messaging service if and only if one sends a request for communication and the other one accepts.
+
+  * **1.1.3. Login and Sign-up**
+    - 1.1.3.1. Unregistered users shall be able to register after giving the necessary information.
+      - 1.1.3.1.1. Users shall give their email address while registering.
+      - 1.1.3.1.2. Users shall give their names while registering.
+      - 1.1.3.1.3. Users shall create a unique username when registering to the system.
+      - 1.1.3.1.4. Users shall set up a password while registering to the system.
+    - 1.1.3.2. Registered users shall be able to login to the system.
+      - 1.1.3.2.1. Users shall be able to login to the system using their email address and their passwords.
+      - 1.1.3.2.2. The users that had forgotten their passwords shall be able to set up a new password.
+
 
 ### 1.2. System Requirements
   * **1.2.1. Learning Materials**
@@ -107,7 +118,9 @@
 
 # Change Log
 
-### 26 February 2018
+### 26 February 2019
  * Added Glossary
  * Fixed requirements according to feedbacks
  * Updated requirements to match with the answers from customer meeting
+### 27 February 2019
+ * Added the requirement part 1.1.3 by Irem. Further changes will be made to this section after determining the details.
