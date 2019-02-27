@@ -9,6 +9,7 @@
 
 * ### [Assigment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-3)
   * [User Personas](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas)
+  * [User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2019group9/wiki/User-Scenarios-and-Mock-ups)
 
 * ### [Assigment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-2)
   * [Questions(19.02.2019)](https://github.com/bounswe/bounswe2019group9/wiki/Questions)
