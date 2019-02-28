@@ -37,7 +37,7 @@
 8. In the page of English language, she sees four different exercise categories. These categories are listening, writing, vocabulary and grammar. She clicks vocabulary.
 9. In first question, she answers randomly and sees that the button she clicked turns into red, so she understand it was a wrong answer. Then she sees the correct one turned into green.
 10. Gülkız solves 3 questions like the first one. She gives the correct answer to the second question randomly, then wrong to the third one.
-11. When learning English words from questions, someone at the office orders a coffee so she quits the app.
+11. When learning English words from questions, someone at the office orders a coffee so she quits the app. After she leaves the app, she sees her score from the beginning of the vocabulary exercise until that moment, 1/3.
 
 ***
 
