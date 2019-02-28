@@ -32,7 +32,7 @@ Aslı is a 20-year-old university student at Bogazici University. French was the
 * Zero vocabulary, zero grammar
 * [Scenario about Gülkız](https://github.com/bounswe/bounswe2019group9/wiki/User-Scenarios-and-Mock-ups#scenario-1)
 
-Gülkız is 55 years old. She works for a software company as office caretaker and lives in Ankara, Turkey. She has a lot of free time at work, when everywhere is clean and none of the developers want to drink tea or coffee. She wants to learn English in her free time. Since she left the school when she is twelve years old, she knows nothing about English. She wants to start at the very beginning. Gülkız has no interest in practising daily English by speaking or texting. She just wants to learn the very basic grammar rules of English, with some vocabulary.
+Gülkız is 55 years old. She works for a software company as office caretaker and lives in Ankara, Turkey. She has a lot of free time at work, when everywhere is clean and none of the developers want to drink tea or coffee. She wants to learn English in her free time. Since she left the school when she is twelve years old, she knows nothing about English. She wants to start at the very beginning. Gülkız has no interest in practising daily English by speaking or texting. She just wants to learn the very basic grammar rules of English, with a little vocabulary.
 
 ### Acceptance Criteria
 1. Requirement 1.1.3.2.1
