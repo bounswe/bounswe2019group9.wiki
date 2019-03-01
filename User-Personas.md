@@ -58,11 +58,14 @@ Gülkız is 55 years old. She works for a software company as office caretaker a
 Francisco is a 37-year-old guitar player living in Cordoba. He is native in Spanish. He knows a lot about the language like grammer, history of the language, etymological knowledge, forgotten words etc. He really enjoys Spanish, so he thought that he can teach some Spanish to transfer his knowledge to other. He also knows English and he is not bad at it. He knows all the grammer, necessary vocabulary etc., but he is not so good at speaking fluently. He thinks that he needs some improvement in his speaking skills, so he wants to speak with someone native in English and do some practice. These are the two main reasons that make him use the application.
 
 ### Acceptance Criteria
-1. Requirement 1.1.3.2.1
-2. Requirements 1.2.1.1 and 1.2.3.1 and 1.1.1.1.2.1
-3. Requirement 1.2.1.2
-4. Requirement 1.1.1.1.2.6
+1. Requirements 1.1.1.1.2.2 and 1.1.1.1.2.5 and 1.1.1.1.2.6 and 1.1.1.1.2.8
+2. Requirements 1.1.2.1 and 1.1.2.1.1 
+3. Requirement 1.1.3.2.1
+4. Requirements 1.1.1.1.2.3 and 1.2.2.1 and 1.2.2.3
 5. Requirements 1.1.1.1.2.3 and 1.2.2.1 and 1.2.2.3
-6. Requirements 1.1.1.1.2.3 and 1.2.2.1 and 1.2.2.3
+6. Requirement 1.2.8.1
+7. Requirement 1.2.8.1.2
+8. Requirement 1.2.9.1
+9. Requirements 1.2.1.1 and 1.2.1.1
 10. Requirements 1.2.1.1 and 1.2.1.1
-12. Requirements 1.1.1.1.2.6
+11. Requirements 1.1.1.1.2.6
