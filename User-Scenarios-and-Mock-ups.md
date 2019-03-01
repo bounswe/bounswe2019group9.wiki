@@ -56,7 +56,7 @@
 7. They give each other feedback and evaluate themselves. Francisco likes the talk and give the expert 3 stars.
 8. After is speaking practiec in English, he opens his Spanish page. He sees a writing exercise of a Spanish learner wating to be graded.
 9. He reads the essay, corrects the mistakes, give feedback and a grade.
-10. After that, he uploads the corrected nd graded essay for the learner.
+10. After that, he uploads the corrected and graded essay for the learner.
 11. He thinks he is done for today, he clicks exit and closes the application.
 
 ***
