@@ -53,7 +53,7 @@ Gülkız is 55 years old. She works for a software company as office caretaker a
 * Expert in Spanish and interested in speaking with an English native
 * Native in Spanish, very good at grammer and everyhing
 * Already good at English and wants to improve speaking skills with a native
-* [Scenario about Francisco](https://github.com/bounswe/bounswe2019group9/wiki/User-Scenarios-and-Mock-ups#scenario-1)
+* [Scenario about Francisco](https://github.com/bounswe/bounswe2019group9/wiki/User-Scenarios-and-Mock-ups#scenario-3)
 
 Francisco is a 37-year-old guitar player living in Cordoba. He is native in Spanish. He knows a lot about the language like grammer, history of the language, etymological knowledge, forgotten words etc. He really enjoys Spanish, so he thought that he can teach some Spanish to transfer his knowledge to other. He also knows English and he is not bad at it. He knows all the grammer, necessary vocabulary etc., but he is not so good at speaking fluently. He thinks that he needs some improvement in his speaking skills, so he wants to speak with someone native in English and do some practice. These are the two main reasons that make him use the application.
 
