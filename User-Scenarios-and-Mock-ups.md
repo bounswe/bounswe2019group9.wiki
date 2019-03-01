@@ -40,3 +40,13 @@
 
 ***
 
+## Scenario 3
+* User : [Francisco Tárrega](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#3-francisco-t%C3%A1rrega)
+* Platform: Android
+* User Type: Registered
+* Language of Interest: English
+* The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
+### Steps and Mock-ups
+1. 
+
+***
