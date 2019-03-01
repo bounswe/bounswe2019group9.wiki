@@ -47,6 +47,16 @@
 * Language of Interest: English
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
 ### Steps and Mock-ups
-1. 
+1. Francisco opens his mobile phone and logins to the system using her mail address and password.
+2. After successfully logging in, the home page opens. He clicks the English in her languages section.
+3. After a look at the exercise meterials such as vocabulary, writing, reading etc. he decides that he wants to make some speaking practice with a native.
+4. He looks up for a native English speaker(also an expert in English) and starts a conversation with someone who is native in English.
+5. After 30 minutes, Francisco and the expert finishes the conversation.
+6. An evaluation panel opens up in front of both of them.
+7. They give each other feedback and evaluate themselves. Francisco likes the talk and give the expert 3 stars.
+8. After is speaking practiec in English, he opens his Spanish page. He sees a writing exercise of a Spanish learner wating to be graded.
+9. He reads the essay, corrects the mistakes, give feedback and a grade.
+10. After that, he uploads the corrected nd graded essay for the learner.
+11. He thinks he is done for today, he clicks exit and closes the application.
 
 ***
