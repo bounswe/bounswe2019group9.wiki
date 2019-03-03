@@ -89,7 +89,6 @@
       - 1.2.4.1.1. When tags of the writing assignment and the interest areas of a user who is able to evaluate the essay are similar, the system recommends that user for grading.
   * **1.2.5. Annotation**
     - 1.2.5.1. The system shall allow the annotation of both text and image content.
-    - 1.2.5.2. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
   * **1.2.6. Rating**
     - 1.2.6.1. The system shall only support rating and commentation between interacting users.
   * **1.2.7. Contribution**
@@ -104,16 +103,30 @@
 
 ## 2. Non-Functional Requirements
 
-### 2.1.Security and Reliability
+### 2.1.Security 
 - 2.1.1. Data of users shall be protected and used according to [LAW ON THE PROTECTION OF PERSONAL DATA](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf)
 - 2.1.2.  The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
+- 2.1.3. System shall be protected to SQL injection.
+- 2.1.4. System should use encryption for personal messages between users.
+- 2.1.5. Usernames and passwords should be hashed before storing.
 
-### 2.2. Availability
-- 2.2.1. Project shall be available on both Android and Web platform. 
-- 2.2.2. The application should be deployable on a manually configurable remote server.
+### 2.2. Reliability
+- 2.2.1. The system shall serve to 300 users without breaking.
 
-### 2.3. Accessibility
-- 2.3.1. The system should be accessible anytime and anywhere.
+### 2.3. Availability
+- 2.3.1. Project shall be available on both Android and Web platform. 
+- 2.3.2. The application should be deployable on a manually configurable remote server.
+- 2.3.3. The system should perform back up everyday. 
+
+### 2.4. Accessibility
+- 2.4.1. The system should have an inside module which vocalizes the text parts to deaf users.
+
+### 2.5. Protocols & Standards
+- 2.5.1. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
+
+### 2.6. Performance
+- 2.6.1. The system shall respond to 100 requests per second.
+- 2.6.2. Maximum response time shall be at most 500 ms.
 
 
 # Change Log
@@ -124,3 +137,5 @@
  * Updated requirements to match with the answers from customer meeting
 ### 27 February 2019
  * Added the requirement part 1.1.3 by Irem. Further changes will be made to this section after determining the details.
+### 3 March 2019
+ * Updated non-functional requirements.
