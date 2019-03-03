@@ -1,3 +1,10 @@
+| Table of Contents  |
+|---|
+| [1. University Student - Aslı Bulut](#scenario-1)  |
+| [2. Caretaker - Gülkız Kızıltuğ](#scenario-2) |
+| [3. Musician - Francisco Tárrega](#scenario-3) |
+
+
 ## Scenario 1
 * User : [Aslı Bulut](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#1-asl%C4%B1-bulut)
 * Platform: Web
@@ -28,16 +35,46 @@
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria-1)
 ### Steps and Mock-ups
 1. After installing the application Gülkız runs it and see the login page. She wants to try the application as a guest before signing up. She chooses to be a guest and see only some limited content.
+
+![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/log_in.png)
+***
 2. Then she chooses 'English' in a list of available languages.
+
+![language_list_guest](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/language_list_guest.png)
+***
 3. The application provides her a limited vocabulary content because she is a guest. In first exercise, she learns what apple, pear, and watermelon mean.
+
+![guest_content](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/guest_content.png)
+***
 4. Without skipping to the second exercise, she decides to sign up because she likes the format and the content. So she goes back to the first page to create an account for herself. Gülkız gives the necessary information; her e-mail address and her name. She creates a password and username for herself. Then she clicks to 'done' and finishes the registration.
+
+![log_in_again](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/log_in_again.png)
+![sign_up](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/sign_up.png)
+***
 5. After logging in to her new account, she is at the home page, she sees the language options and she chooses English. 
+
+![language_list_user](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/language_list_user.png)
+***
 6. She does not want to solve the proficiency exam, which is recommended by the system, since she is aware that she is a beginner. So she goes to the A1 level exercises.
+
+![should_take_proficiency](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/should_take_proficiency.png)
+***
 7. In the page of English language, she sees five different exercise categories. These categories are listening, reading, writing, vocabulary and grammar. She clicks vocabulary.
-8. In first question, she answers randomly and sees that the button she clicked turns into red, so she understand it was a wrong answer. Then she sees the correct one turned into green. 
+
+![category_choice](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/category_choice.png)
+***
+8. In first question, she answers randomly and sees that the button she clicked turns into red, so she understand it was a wrong answer. Then she sees the correct one turned into green.
+
+![first_question](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/first_question.png)
+*** 
 9. Gülkız solves totally 3 questions like the first one. She gives the correct answer to the second question randomly, then wrong to the third one.
+
+![second_question](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/second_question.png)
+![third_question](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/third_question.png)
+***
 10. When learning English words from questions, someone at the office orders a coffee so she quits the app. After she leaves the app, she sees her score from the beginning of the vocabulary exercise until that moment, 1/3.
 
+![third_question](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/third_question.png)
 ***
 
 ## Scenario 3
