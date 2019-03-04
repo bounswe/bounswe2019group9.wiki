@@ -114,6 +114,10 @@
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
 ### Steps and Mock-ups
 1. Francisco opens his mobile phone and logins to the system using her mail address and password.
+
+![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/1.png)
+***
+
 2. After successfully logging in, the home page opens. He clicks the English in her languages section.
 3. After a look at the exercise meterials such as vocabulary, writing, reading etc. he decides that he wants to make some speaking practice with a native.
 4. He looks up for a native English speaker(also an expert in English) and starts a conversation with someone who is native in English.
