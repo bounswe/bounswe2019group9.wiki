@@ -115,7 +115,7 @@
 ### Steps and Mock-ups
 1. Francisco opens his mobile phone and logins to the system using her mail address and password.
 
-![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/1.png)
+![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/1-login.png)
 ***
 
 2. After successfully logging in, the home page opens. He clicks the English in her languages section.
