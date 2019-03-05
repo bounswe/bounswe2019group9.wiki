@@ -32,6 +32,12 @@
 	* [Manim](https://github.com/bounswe/bounswe2019group9/wiki/Manim)
 	* [Spacemacs](https://github.com/syl20bnr/spacemacs)
 
+### :notebook_with_decorative_cover: [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
+* [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
+* [Meeting 2](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-2)
+* [Meeting 3](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-3)
+* [Meeting 4](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-4)
+
 ### :dancers: Team Members
 * [Egemen Göl](https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l)
 * [Ahmet Gedemenli](https://github.com/bounswe/bounswe2019group9/wiki/Ahmet-Gedemenli)
@@ -48,9 +54,3 @@
 ### :books: [Resources](https://github.com/bounswe/bounswe2019group9/wiki/Resources)
 
 ### :telephone_receiver: [Team Communication Plan](https://github.com/bounswe/bounswe2019group9/wiki/Team-Communication-Plan)
-
-### :notebook_with_decorative_cover: [Meeting Notes](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-Notes)
-* [Meeting 1](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-1)
-* [Meeting 2](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-2)
-* [Meeting 3](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-3)
-* [Meeting 4](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-4)
