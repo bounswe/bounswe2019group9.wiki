@@ -35,3 +35,4 @@
 |4|Egemen|Check and review use case and class diagram| 14 March @23.59 | use case and class diagram |
 |5|Ahmet|Check and review use case and sequence diagram| 18 March @23.59| use case and sequence case diagram |
 |6|Halit|Check and review class diagram and sequence diagram| 18 March @23.59| class and sequence diagram |
+|7|Burhan|Edit home page of our github repo| 18 March @23.59 | all |
