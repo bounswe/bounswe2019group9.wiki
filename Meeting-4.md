@@ -1,7 +1,7 @@
 # Meeting 4 - 5 March 2019 19.00 ~ CMPE Lounge
 
 ## Participants
-1. Halit Özsoy
+1. Ahmet Gedemenli
 2. İbrahim Can Kaplan 
 3. Emirhan Yasin Çetin 
 4. Arda Barış Budak
@@ -9,7 +9,6 @@
 6. Ali Ramazan Mert
 7. Gamze Gülbahar
 8. İrem Uğuz
-9. Ahmet Gedemenli
 
 ## Agenda
 1. Talk about today's problem session, bring everyone up to speed. 
