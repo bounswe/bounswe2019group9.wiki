@@ -8,15 +8,15 @@
 ## :page_with_curl: Assigments
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
- ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-3)
+ ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-3)
   * [User Personas](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas)
   * [User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2019group9/wiki/User-Scenarios-and-Mock-ups)
 
-* ### [Assignment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-2)
+* ### [Assignment 2](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-2)
   * [Questions(19.02.2019)](https://github.com/bounswe/bounswe2019group9/wiki/Questions)
   * [Customer Meeting I (26.02.2019)](https://github.com/bounswe/bounswe2019group9/wiki/Customer-Meeting-1)
 
-* ### [Assignment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assigment-1)
+* ### [Assignment 1](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-1)
 	* [Alphalens](https://github.com/bounswe/bounswe2019group9/wiki/Alphalens)
 	* [Pandas](https://github.com/bounswe/bounswe2019group9/wiki/Pandas)
 	* [D3](https://github.com/bounswe/bounswe2019group9/wiki/D3)
