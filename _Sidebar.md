@@ -8,7 +8,8 @@
 ## :page_with_curl: Assigments
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
- ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-3)
+
+* ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-3)
   * [User Personas](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas)
   * [User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2019group9/wiki/User-Scenarios-and-Mock-ups)
 
