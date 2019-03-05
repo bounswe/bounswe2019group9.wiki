@@ -1,37 +1,37 @@
 # Glossary
  
- * **User:** A person using the app/web platform of the project
-    * **Guest:** A user who is not registered yet
-    * **Registered:** A user who has signed up to the platform
-    * **Admin:** A user with special privileges
- * **Language:** One of English/Turkish/Chinese or other provided language in the platform
+ * **User:** A person using the app/web platform of the project.
+    * **Guest:** A user who is not registered yet.
+    * **Registered:** A user who has signed up to the platform.
+    * **Admin:** A user with special privileges.
+ * **Language:** One of English/Turkish/Chinese or other provided language in the platform.
  * **Learning Material:** Content in one of the categories below, in one of the types below, in a given language used to teach users that language. 
-    * **Categories:** Categories of a learning material, one of Listening, Reading, Grammar, Vocabulary or Writing
-        * **Listening:** Materials relating to improving listening skills in a given language
-        * **Reading:** Materials relating to improving reading skills in a given language
-        * **Grammar:** Materials relating to improving grammar skills in a given language
-        * **Vocabulary:** Materials relating to improving vocabulary skills in a given language
-        * **Writing:** Materials relating to improving writing skills in a given language
-    * **Types:** Types of a learning material, one of Notes, Assignment, Exercise or Exam
-        * **Notes:** Materials that present notes about the content
-        * **Assignments:** Materials that require user to write a long answer(paragraph, essay, etc.) and another user to review & evaluate
-        * **Exercises:** Materials that require user to answer questions which can be automatically graded
- * **Proficiency Exam:** A special exam consisting of questions used to evaluate the expertise of a user in a given language if the user wants to start directly from any level higher than `A1`
+    * **Categories:** Categories of a learning material, one of Listening, Reading, Grammar, Vocabulary or Writing.
+        * **Listening:** Materials relating to improving listening skills in a given language.
+        * **Reading:** Materials relating to improving reading skills in a given language.
+        * **Grammar:** Materials relating to improving grammar skills in a given language.
+        * **Vocabulary:** Materials relating to improving vocabulary skills in a given language.
+        * **Writing:** Materials relating to improving writing skills in a given language.
+    * **Types:** Types of a learning material, one of Notes, Assignment, Exercise or Exam.
+        * **Notes:** Materials that present notes about the content.
+        * **Assignments:** Materials that require user to write a long answer(paragraph, essay, etc.) and another user to review & evaluate.
+        * **Exercises:** Materials that require user to answer questions which can be automatically graded.
+ * **Proficiency Exam:** A special exam consisting of questions used to evaluate the expertise of a user in a given language if the user wants to start directly from any level higher than `A1`.
  * **Achievement:** A user can get special labels according to accomplishing some tasks with given conditions, such as in 2 minutes.
- * **Progress of Learning:** The statistics about the users' learning history of a given language ie: accomplished exercises, assigments, durations
+ * **Progress of Learning:** The statistics about the users' learning history of a given language ie: accomplished exercises, assigments, durations.
  * **Interaction:** Users can interact with each other in either one of the ways below. 
-    * **Communication:** A user request another user to chat, and if that user accepts the request, they can chat privately.
-        * **Request:** A user can send a chat request to other users and if the other user accepts they can communicate
+    * **Communication:** A user can send a request to another user to chat privately.
+        * **Request:** When a user sends a chat request to another user, chatting only starts after receiver user accepts the request. 
     * **Review:** The process of a user grading another user's writing assigment, and providing feedbacks to that user related to the assigment.
-        * **Feedback:** An explanation of how the user can do better or an error found in one's writing assigment
-        * **Annotation:** A user can add annotation on the writing assigment he/she is reviewing to present feedbacks to the other user
- * **Rating:** A user can rate other users he/she interacted based on the related interaction 
- * **Comment:** A user can comment about other users he/she interacted based on the related interaction   
- * **Level of Expertise:**: The users' level of proficiency shown as either `A1`, `A2`, `B1`, `B2`, `C1` or `C2` in a given language 
- * **Search System:** A system allowing users to search for contents in a given language
-    * **Basic Search System:** A search system based on keywords and semantic search
-    * **Advanced Search System:** A search system that allows search and filter features by type, category, topic, difficulty and tag
- * **Contribution System:** Users can upload new learning materials and suggest them to be added to the system, or they can suggest new tags to existing material
+        * **Feedback:** An explanation of how the user can do better or an error found in one's writing assignment. 
+        * **Annotation:** A user can add annotation to the writing assigment he/she is reviewing to give feedback to the reviewee.
+ * **Rating:** A user can rate other users he/she interacted based on the related interaction.
+ * **Comment:** A user can comment about other users he/she interacted based on the related interaction. 
+ * **Level of Expertise:**: The users' level of proficiency shown as either `A1`, `A2`, `B1`, `B2`, `C1` or `C2` in a given language. 
+ * **Search System:** A system allowing users to search for contents in a given language. 
+    * **Basic Search System:** A search system based on keywords and semantic search. 
+    * **Advanced Search System:** A search system that allows search and filter features by type, category, topic, difficulty and tags. 
+ * **Contribution System:** Users can upload new learning materials and suggest them to be added to the system, or they can suggest new tags to existing material. 
     * **Verification:** Admins can verify suggested tags to existing material to add them to the system. Also, for suggested new user uploaded materials, either a specified amount of users can support the suggestion to approval or an admin user can verify the material by himself/herself.  
  
 # Requirements 
@@ -103,23 +103,23 @@
 
 ## 2. Non-Functional Requirements
 
-### 2.1.Security 
-- 2.1.1. Data of users shall be protected and used according to [LAW ON THE PROTECTION OF PERSONAL DATA](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf)
+### 2.1. Security 
+- 2.1.1. User data shall be protected and used according to [LAW ON THE PROTECTION OF PERSONAL DATA](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf)
 - 2.1.2.  The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
-- 2.1.3. System shall be protected to SQL injection.
+- 2.1.3. System shall be protected against SQL injection.
 - 2.1.4. System should use encryption for personal messages between users.
-- 2.1.5. Usernames and passwords should be hashed before storing.
+- 2.1.5. Storing of usernames and passwords should conform to security standards such as hashing.
 
 ### 2.2. Reliability
 - 2.2.1. The system shall serve to 300 users without breaking.
 
 ### 2.3. Availability
-- 2.3.1. Project shall be available on both Android and Web platform. 
+- 2.3.1. Project shall be available on both Android and Web platforms. 
 - 2.3.2. The application should be deployable on a manually configurable remote server.
-- 2.3.3. The system should perform back up everyday. 
+- 2.3.3. The system should perform back up daily.
 
 ### 2.4. Accessibility
-- 2.4.1. The system should have an inside module which vocalizes the text parts to deaf users.
+- 2.4.1. The system should appeal and work for both visually and hearing impaired users. Learning materials provided should be filtered according to their impairments.
 
 ### 2.5. Protocols & Standards
 - 2.5.1. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
@@ -139,3 +139,5 @@
  * Added the requirement part 1.1.3 by Irem. Further changes will be made to this section after determining the details.
 ### 3 March 2019
  * Updated non-functional requirements.
+### 5 March 2019
+ * Proof-read and made minor corrections. 
