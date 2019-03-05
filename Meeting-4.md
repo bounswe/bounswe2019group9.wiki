@@ -6,11 +6,10 @@
 3. Emirhan Yasin Çetin 
 4. Arda Barış Budak
 5. Egemen Göl (Today, meeting notes are written by Egemen)
-6. Burhan Can Akkuş
-7. Ali Ramazan Mert
-8. Gamze Gülbahar
-9. İrem Uğuz
-10. Ahmet Gedemenli
+6. Ali Ramazan Mert
+7. Gamze Gülbahar
+8. İrem Uğuz
+9. Ahmet Gedemenli
 
 ## Agenda
 1. Talk about today's problem session, bring everyone up to speed. 
