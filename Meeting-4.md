@@ -5,7 +5,7 @@
 2. İbrahim Can Kaplan 
 3. Emirhan Yasin Çetin 
 4. Arda Barış Budak
-5. Egemen Göl (Today, meeting notes are written by Emirhan)
+5. Egemen Göl (Today, meeting notes are written by Egemen)
 6. Burhan Can Akkuş
 7. Ali Ramazan Mert
 8. Gamze Gülbahar
