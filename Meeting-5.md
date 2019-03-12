@@ -38,12 +38,12 @@
 
 | No. | Who                   | What                                                                   | Deadline | Prerequisite |
 |  -: | :--------:            | :-------:                                                              | :-----:  | :---         |
-|   1 | İrem, Ahmet, Emirhan  | Split user scenerios                                                   |          |              |
-|   2 | Halit, Gamze, Arda    | Divide mockups and add arrows                                          |          |              |
-|   3 | Egemen                | Upload the "Use Case Review" document and Class Diagram tutorial video |          |              |
-|   4 | Gamze, İbrahim, Ahmet | Update Requirements and Use Case Diagram, according to review and Q&A  |          |              |
-|   5 | Emirhan, İrem         | Start preparing Class Diagram                                          |          |              |
-|   6 | Ahmet                 | Will compile questions to be asked to the customer                     |          |              |
-|   7 | Burhan                | Will join to the Sequence Diagram team                                 |          |              |
+|   1 | İrem, Ahmet, Emirhan  | Split user scenarios                                                   | 20 March 23.59 |              |
+|   2 | Halit, Gamze, Arda    | Divide mockups and add arrows                                          |  20 March 23.59        |              |
+|   3 | Egemen                | Upload the "Use Case Review" document and Class Diagram tutorial video |   14 March 23.59       |              |
+|   4 | Gamze, İbrahim, Ahmet | Update Requirements and Use Case Diagram, according to review and Q&A  |   17 March 23.59       |              |
+|   5 | Emirhan, İrem         | Start preparing Class Diagram                                          |   14 March 23.59       |              |
+|   6 | Ahmet                 | Will compile questions to be asked to the customer                     |    17 March 23.59      |              |
+|   7 | Burhan                | Will join to the Sequence Diagram team                                 |  Immediately        |              |
 
 
