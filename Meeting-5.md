@@ -1,4 +1,4 @@
-# Meeting 5 - 12 March 2019 19.00 ~ CMPE Lounge
+# Meeting 5 - 12 March 2019 19.00 - 20.30 ~ CMPE Lounge
 
 ## Participants
 1. Ahmet Gedemenli
