@@ -3,3 +3,4 @@
 * [Markdown Editor](https://stackedit.io/app)
 * [Mockup Tool Choices](https://www.mockplus.com/blog/post/top-8-prototyping-tools-recommended-in-2017)
 * [Mockup tool, first candidate Balsamiq](https://balsamiq.com/index.html) 
+* [UML Use Case Diagram Tutorial](https://www.youtube.com/watch?v=zid-MVo7M-E)
