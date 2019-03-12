@@ -7,6 +7,7 @@
 4. Gamze Gülbahar
 5. İrem Uğuz
 6. Halit Özsoy
+7. Burhan Akkuş
 
 ## Agenda
 1. Review and improve the accuracy and precision of the requirements.
