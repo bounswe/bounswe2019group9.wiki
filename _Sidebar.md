@@ -2,7 +2,6 @@
 ### :house: [Home](https://github.com/bounswe/bounswe2019group9/wiki)
 
 ### :earth_americas: [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
-* [Summary attempt](https://github.com/bounswe/bounswe2019group9/wiki/Summary-Attempt)
 * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
 
 ## :page_with_curl: Assigments
