@@ -42,7 +42,7 @@
   * **1.1.1. Users**
     - 1.1.1.1. There will be three types of users.
     - **1.1.1.1.1. Guests**
-      - 1.1.1.1.1.1. Guest users can access a selected number of resources before being prompted for registering.
+      - 1.1.1.1.1.1. Guest users can access 5 exercises for each type of learning materials(except writing) before being prompted for registering.
     - **1.1.1.1.2. Registered Users**
       - 1.1.1.1.2.1. These users should access to materials anytime and anywhere.
       - 1.1.1.1.2.2. The users who want to start from higher level, shall take a proficiency exam.
@@ -141,3 +141,5 @@
  * Updated non-functional requirements.
 ### 5 March 2019
  * Proof-read and made minor corrections. 
+### 14 March 2019
+ * Guest user's access details are determined and edited relevant parts. 
