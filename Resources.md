@@ -4,3 +4,5 @@
 * [Mockup Tool Choices](https://www.mockplus.com/blog/post/top-8-prototyping-tools-recommended-in-2017)
 * [Mockup tool, first candidate Balsamiq](https://balsamiq.com/index.html) 
 * [UML Use Case Diagram Tutorial](https://www.youtube.com/watch?v=zid-MVo7M-E)
+* [LucidChart Class Diagram Tutorial](https://www.lucidchart.com/pages/uml-class-diagram)
+* [UML Class Diagram Relationships Explanation](https://creately.com/blog/diagrams/class-diagram-relationships/)
