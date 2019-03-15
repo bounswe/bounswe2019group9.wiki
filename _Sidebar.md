@@ -7,6 +7,7 @@
 ## :page_with_curl: Assigments
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
+  * [Class Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram)
 
 * ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-3)
   * [User Personas](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas)
