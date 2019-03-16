@@ -4,11 +4,13 @@
 ### :earth_americas: [Project: Language Learning Platform](https://github.com/bounswe/bounswe2019group9/wiki/Project:-Language-Learning-Platform)
 * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
 
-## :page_with_curl: Assigments
+## :page_with_curl: Assignments
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram)
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Diagram)
+    * [Review 1](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Review-1)
+    * [Review 2](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Review-2)
 
 * ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-3)
   * [User Personas](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas)
