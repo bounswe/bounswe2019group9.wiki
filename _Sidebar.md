@@ -11,6 +11,9 @@
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Diagram)
     * [Review 1](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Review-1)
     * [Review 2](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Review-2)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group9/wiki/Sequence-Diagrams)
+
+
 
 * ### [Assignment 3](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-3)
   * [User Personas](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas)
