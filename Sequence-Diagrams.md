@@ -5,3 +5,6 @@
 
 3.Interactions
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Web%20Sequence%20Diagram.png)
+
+4.Search
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Search2.png)
