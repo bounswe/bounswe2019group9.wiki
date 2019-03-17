@@ -2,3 +2,6 @@
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Exercise.png)
 
 2.Writing Exercise![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Writing%20Exercise.png)
+
+3.Interactions
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Web%20Sequence%20Diagram.png)
