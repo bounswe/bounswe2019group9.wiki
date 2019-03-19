@@ -8,6 +8,7 @@
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram)
+    * [Review 1](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram-Review-1)
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Diagram)
     * [Review 1](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Review-1)
     * [Review 2](https://github.com/bounswe/bounswe2019group9/wiki/Use-Case-Review-2)
