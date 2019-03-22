@@ -1,16 +1,18 @@
 | Table of Contents  |
 |---|
-| [1. University Student - Aslı Bulut](#scenario-1)  |
+| [1. University Student - Aslı Bulut](#1aslı-bulut)  |
 | [2. Caretaker - Gülkız Kızıltuğ](#scenario-2) |
 | [3. Musician - Francisco Tárrega](#scenario-3) |
 
-
-## Scenario 1.1 - Login
+# User Scenarios
+# 1.Aslı Bulut
 * User : [Aslı Bulut](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#1-asl%C4%B1-bulut)
 * Platform: Web
 * User Type: Registered
 * Language of Interest: French
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
+
+## Scenario 1.1 - Login
 ### Steps and Mock-ups
 1. Aslı opens her laptop and logins to the system using her mail address and password.
 
@@ -22,11 +24,6 @@
 ***
 
 ## Scenario 1.2 - Solving Grammar Excercise For French
-* User : [Aslı Bulut](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#1-asl%C4%B1-bulut)
-* Platform: Web
-* User Type: Registered
-* Language of Interest: French
-* The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
 ### Steps and Mock-ups
 
 1. In the French language's page, she sees different categories of exercises. There is listening, writing, vocabulary and grammar section. She clicks the grammar section to continue her exercise.
@@ -42,17 +39,15 @@
 ![question5](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assets/mockup-1-images/m5.png)
 *** 
 
-5. She finishes 17 questions about Past Tense and completes the exercise.
+5. She finishes 17 questions about Past Tense and completes the exercise. At the end of the exercise, she sees that she made 13 correct answers and 4 wrong answers in 13 minutes. She feels tired after solving so many questions and closes the program.
+![end](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assets/mockup-1-images/m10.png)
 
 *** 
 ## Scenario 1.3 - Advanced Search
-* User : [Aslı Bulut](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#1-asl%C4%B1-bulut)
-* Platform: Web
-* User Type: Registered
-* Language of Interest: French
-* The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
 ### Steps and Mock-ups
 1. She clicks the search bar on the page and clicks the advanced search.
+![search](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assets/mockup-1-images/m6.png)
+***
 
 2. In the advanced search page, she adds measurements and vocabulary tags to her search and adds a filter for B2 level as it is her current level in French. Then she hits the search button.
 ![advanced_search](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assets/mockup-1-images/m7.png)
@@ -64,19 +59,8 @@
 
 4. She studies the notes about the exercise by clicking the notes button on the exercise part.
 ![notes](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assets/mockup-1-images/m9.png)
-*** 
-## Scenario 1.3 - Statistics About An Excercise
-* User : [Aslı Bulut](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#1-asl%C4%B1-bulut)
-* Platform: Web
-* User Type: Registered
-* Language of Interest: French
-* The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
-### Steps and Mock-ups
-11. Then she wents to the questions and solves the 17 questions of that exercise.
-12. At the end of the exercise, she sees that she made 13 correct answers and 4 wrong answers in 13 minutes. She feels tired after solving so many questions and closes the program.
-![end](https://github.com/bounswe/bounswe2019group9/blob/master/docs/assets/mockup-1-images/m10.png)
-
 ***
+
 
 ## Scenario 2
 * User : [Gülkız Kızıltuğ](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#2-g%C3%BClk%C4%B1z-kiziltu%C4%9E)
