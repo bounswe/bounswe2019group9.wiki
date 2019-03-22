@@ -1,8 +1,19 @@
+### Markdown
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* [Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)
 * [Markdown Editor](https://stackedit.io/app)
+
+### Git
+* [Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)
+
+### Mockup
 * [Mockup Tool Choices](https://www.mockplus.com/blog/post/top-8-prototyping-tools-recommended-in-2017)
 * [Mockup tool, first candidate Balsamiq](https://balsamiq.com/index.html) 
+
+### Diagrams
 * [UML Use Case Diagram Tutorial](https://www.youtube.com/watch?v=zid-MVo7M-E)
 * [LucidChart Class Diagram Tutorial](https://www.lucidchart.com/pages/uml-class-diagram)
 * [UML Class Diagram Relationships Explanation](https://creately.com/blog/diagrams/class-diagram-relationships/)
+
+### Design Patterns
+* [Source Making - Design Patterns](https://sourcemaking.com/design_patterns)
+* [Refactoring Guru - Design Patterns](https://refactoring.guru/design-patterns/)
