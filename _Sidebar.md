@@ -45,6 +45,8 @@
 * [Meeting 3](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-3)
 * [Meeting 4](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-4)
 * [Meeting 5](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-5)
+* [Meeting 6](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-6)
+
 
 ### :dancers: Team Members
 * [Egemen Göl](https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l)
