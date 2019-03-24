@@ -1,4 +1,4 @@
-https://avatars1.githubusercontent.com/u/47534165?s=400&u=6587302d1bf6281127850db0b7535256bf521bd7&v=4 
+![Arda Barış Budak](https://avatars1.githubusercontent.com/u/47534165?s=400&u=6587302d1bf6281127850db0b7535256bf521bd7&v=4)
 
 I am a second year undergrad Computer Engineering student at Bogazici University.
 
