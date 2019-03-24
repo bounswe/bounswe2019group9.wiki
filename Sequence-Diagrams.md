@@ -1,6 +1,9 @@
 1. Login
-![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Login.pdf)
-
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Login.png)
+2. Register
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Register.png)
+3. Ban User
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Ban%20user.png)
 1. Exercise
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Exercise.png)
 
