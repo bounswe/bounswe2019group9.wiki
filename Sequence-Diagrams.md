@@ -10,11 +10,13 @@
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Rate%20User.png)
 6. Exercise
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Exercise1.png)
-7. Verify Tag
+7. Review
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Review.png)
+8. Verify Tag
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/VerifyTag.png)
-8. Basic Search
+9. Basic Search
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/BasicSearch.png)
-9. Writing Assignment
+10. Writing Assignment
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Writing%20Assignment.png)
-10. Writing Review
+11. Writing Review
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Writing%20Review.png)
