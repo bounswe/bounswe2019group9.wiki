@@ -1,6 +1,6 @@
 ### Class Diagram - 25 March 2019
 
-![ClassDiagram](https://github.com/bounswe/bounswe2019group9/raw/master/docs/assets/diagrams/class/ClassDiagram.png)
+[![ClassDiagram](https://github.com/bounswe/bounswe2019group9/raw/master/docs/assets/diagrams/class/ClassDiagram.png)](https://github.com/bounswe/bounswe2019group9/raw/master/docs/assets/diagrams/class/ClassDiagram.png)
 
 -----
 
