@@ -4,5 +4,7 @@
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Register.png)
 3. Ban User
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Ban%20user.png)
-3. Verify Tag
+4. Verify Tag
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/VerifyTag.png)
+5. Basic Search
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/BasicSearch.png)
