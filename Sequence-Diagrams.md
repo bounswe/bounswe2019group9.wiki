@@ -9,7 +9,7 @@
 5.Rate User
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Rate%20User.png)
 6.Exercise
-![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Exercise.png)
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Exercise1.png)
 7. Verify Tag
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/VerifyTag.png)
 8. Basic Search
