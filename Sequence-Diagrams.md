@@ -4,11 +4,11 @@
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Register%20(1).png)
 3. Ban User
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Ban%20user%20(1).png)
-4.Comment User
+4. Comment User
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Comment%20User.png)
-5.Rate User
+5. Rate User
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Rate%20User.png)
-6.Exercise
+6. Exercise
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Exercise1.png)
 7. Verify Tag
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/VerifyTag.png)
