@@ -14,3 +14,7 @@
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/VerifyTag.png)
 8. Basic Search
 ![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/BasicSearch.png)
+9. Writing Assignment
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Writing%20Assignment.png)
+10. Writing Review
+![](https://github.com/bounswe/bounswe2019group9/blob/master/docs/Writing%20Review.png)
