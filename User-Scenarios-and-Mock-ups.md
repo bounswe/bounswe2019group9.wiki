@@ -62,12 +62,13 @@
 ***
 
 
-## Scenario 2
+# 2. Gülkız Kızıltuğ
 * User : [Gülkız Kızıltuğ](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#2-g%C3%BClk%C4%B1z-kiziltu%C4%9E)
 * Platform: Android
 * User Type: Guest-Registered
 * Language of Interest: English
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria-1)
+## Scenario 2.1 - Guest User
 ### Steps and Mock-ups
 1. After installing the application Gülkız runs it and see the login page. She wants to try the application as a guest before signing up. She chooses to be a guest and see only some limited content.
 
@@ -81,11 +82,15 @@
 
 ![guest_content](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/guest_content.png)
 ***
+## Scenario 2.2 - Register
+### Steps and Mock-ups
 4. Without skipping to the second exercise, she decides to sign up because she likes the format and the content. So she goes back to the first page to create an account for herself. Gülkız gives the necessary information; her e-mail address and her name. She creates a password and username for herself. Then she clicks to 'done' and finishes the registration.
 
 ![log_in_again](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/log_in_again.png)
 ![sign_up](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/sign_up.png)
 ***
+## Scenario 2.3 - Beginner Exercises
+### Steps and Mock-ups
 5. After logging in to her new account, she is at the home page, she sees the language options and she chooses English. 
 
 ![language_list_user](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/language_list_user.png)
