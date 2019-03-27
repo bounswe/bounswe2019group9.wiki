@@ -1,5 +1,5 @@
 
-# Meeting 7 - 26 March 2019 20.00 - 21.00 ~ CMPE Lounge  
+# Meeting 7 - 26 March 2019 20.00 - 21.45 ~ CMPE Lounge  
   
 ## Participants  
 1. Arda Barış Budak  
@@ -9,7 +9,7 @@
 5. Egemen Göl
 6. Gamze Gülbahar
 7. Ali Ramazan Mert
-8. Burhan Can Akkuş (Ben yazdım.)
+8. Burhan Can Akkuş (Notetaker)
 9. Emirhan Çetin
 10. Halit Özsoy
 
