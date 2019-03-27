@@ -47,6 +47,7 @@
 * [Meeting 4](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-4)
 * [Meeting 5](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-5)
 * [Meeting 6](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-6)
+* [Meeting 7](https://github.com/bounswe/bounswe2019group9/wiki/Meeting-7)
 
 
 ### :dancers: Team Members
