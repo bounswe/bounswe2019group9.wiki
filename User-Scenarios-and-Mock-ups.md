@@ -117,12 +117,14 @@
 ![third_question](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-2-images/third_question.png)
 ***
 
-## Scenario 3
+# Scenario 3
 * User : [Francisco Tárrega](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#3-francisco-t%C3%A1rrega)
 * Platform: Android
 * User Type: Registered
 * Language of Interest: English
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
+
+##Scenario 3.1 Login from mobile phone
 ### Steps and Mock-ups
 1. Francisco opens his mobile phone and logins to the system using her mail address and password.
 
@@ -133,6 +135,8 @@
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/2-homepage.png)
 ***
+##Scenario 3.2 Speaking practice and feedback
+### Steps and Mock-ups
 3. After a look at the exercise meterials such as vocabulary, writing, reading etc. he decides that he wants to make some speaking practice with a native.
 
 
@@ -156,7 +160,9 @@
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/7.png)
 ***
-8. After is speaking practiec in English, he opens his Spanish page. He sees a writing exercise of a Spanish learner wating to be graded.
+##Scenario 3.3 Grading essays
+### Steps and Mock-ups
+8. After his speaking practice in English, he opens his Spanish page. He sees a writing exercise of a Spanish learner wating to be graded.
 
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/8.png)
