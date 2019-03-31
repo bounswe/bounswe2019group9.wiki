@@ -34,3 +34,12 @@
 - The use case diagram has been updated after the feedback that we received
 - A class diagram evaluation has been made for the milestone report
 
+### 4. Ali Ramazan Mert
+- Set up a doodle for meeting times in first meeting.
+- Added my father's github repo documentation to the wiki
+- Made the issue labels by searching for some tips about them.
+- Arranged and assigned most of the issues, made the necessary changes when needed and seperated most of the work precisely.
+- Made my personal wiki page.
+- Added the glossary part in requirements with Halit.
+- Made a sequence diagram and helped my workmates doing it.
+- Added a photo to my personal wiki page and issued week 7's all work to the decided people.
