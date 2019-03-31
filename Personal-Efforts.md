@@ -10,3 +10,17 @@
 * Updated use case diagrams with respect to given feedback from TAs.
 * Wrote ‘Moving Forward’ - which is in the executive summary - part of the Milestone Project.
 
+### 2. İrem Uğuz
+* Been selected as team communicator. As a communicator, tried to reach other group members and reported the active members to TAs and instructor. Also, asked about unclear parts of the assignments in Piazza.
+* Found two GitHub repos that are well designed and added those repos to the sidebar.
+* Prepared the Communication Plan page.
+* Wrote the agenda for Meeting 2 and Meeting 3.
+* Attended the Ps 2 and shared its contents with the group members.
+* Added little icons next to headers in the sidebar so the wiki page looks more colourful.
+* Created user persona Aslı Bulut and wrote the step by step scenario for that user persona. After the feedback we received about making the scenarios atomic, split the scenario to three so each scenario is atomic and easier to understand.
+* Prepared the class diagram for the project with Emirhan. Emirhan created the classes and I added arguments and return variables, added a few classes and methods and draw the diagram with suitable arrows and numbers.
+* After getting the feedback, redesigned the class diagram and created a new diagram for it.
+* Attended the ps 6 and told about its content to group members.
+* Opened the Efforts Document so the team members will be able to write their personal efforts.
+* Wrote an evaluation about the use case diagram to Milestones Report.
+
