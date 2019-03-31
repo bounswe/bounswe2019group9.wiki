@@ -8,6 +8,7 @@
 
 * ### Milestone Report
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Efforts)
+  * [Moving Forward](https://github.com/bounswe/bounswe2019group9/wiki/Moving-Forward)
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram)
