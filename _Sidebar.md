@@ -6,6 +6,9 @@
 
 ## :page_with_curl: Assignments
 
+* ### Milestone Report
+  * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Efforts)
+
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram)
     * [Review 1](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram-Review-1)
