@@ -23,4 +23,5 @@
 * Attended the ps 6 and told about its content to group members.
 * Opened the Efforts Document so the team members will be able to write their personal efforts.
 * Wrote an evaluation about the use case diagram to Milestones Report.
+* Added deliverables to milestone report.
 
