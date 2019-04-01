@@ -43,3 +43,20 @@
 - Added the glossary part in requirements with Halit.
 - Made a sequence diagram and helped my workmates doing it.
 - Added a photo to my personal wiki page and issued week 7's all work to the decided people.
+
+### 5. Halit Özsoy
+* Opened up a Slack workspace, added GitHub and Poll bots, created a new bot for Piazza & Slack integration.
+* Created the first versions of these wiki pages: Meeting Notes, Communication Plan, Sidebar.
+* Wrote wiki page, *Meeting Notes 1*
+* Documented 2 GitHub repos, *KoaJS* and *microservices-demo* for the first assignment.
+* Wrote the *Glossary* section of the *Requirements* page with Ali.
+* Created an Android Mock-Up for the persona, *Gülkız Kızıltuğ*
+* Attended PS-4 and shared its contents with the group members.
+* Reviewed the first draft of the Use-Case Diagram over Slack.
+* Reviewed the draft of the Class Diagram.
+* Redesigned schemes, structures and patterns of the class diagram.
+* Completed the last version of the class diagram and explained it to *Sequence Diagram Team*
+* Reviewed the last versions of the sequence diagrams in person. 
+* Created the initial template version of the Milestone Report.
+
+
