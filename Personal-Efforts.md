@@ -68,3 +68,13 @@
 * Reviewed the last version of the class diagram in person.
 * Remade the Sequence Diagrams with Arda according to the feedback given.
 
+### 7. Ahmet Gedemenli
+* Documented a GitHub repository *Audio Modem* for the first assignment.
+* Created a personal wiki page.
+* Attended Customer Meeting I and asked questions to the customer. 
+* Documented and uploaded Customer Meeting I to the Github, with the answers.
+* Attended PS-2 and shared its contents with the group members.
+* Researched about Web Annotation Model and shared it with the team.
+* Created a user persona named *Gülkız Kızıltuğ* and created a scenario for that persona. After the feedback we received about making the scenarios atomic, split the scenario to three so each scenario is atomic and easier to understand.
+* Attended to the re-creation of the class diagram, with Halit and Irem.
+* Compiled the questions of the team and asked to the customer. Then documented it, as Customer Meeting II, and shared with the group members by uploading to Github.
