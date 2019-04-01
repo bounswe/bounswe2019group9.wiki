@@ -59,4 +59,12 @@
 * Reviewed the last versions of the sequence diagrams in person. 
 * Created the initial template version of the Milestone Report.
 
+### 6. Burhan Akkuş
+* Wrote wiki page, *Meeting Notes 7*
+* Documented GitHub repo *StockFish* for the first assignment.
+* Edited and organized the Questions of Customer Meeting I.
+* Attended PS-4 and shared its contents with the group members.
+* Created the first version of Sequence Diagrams with Ali and Arda.
+* Reviewed the last version of the class diagram in person.
+* Remade the Sequence Diagrams with Arda according to the feedback given.
 
