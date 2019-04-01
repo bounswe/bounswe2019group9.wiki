@@ -124,7 +124,6 @@
 * User Type: Registered
 * Language of Interest: English
 * The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
-
 ## Scenario 3.1 Login from mobile phone
 ### Steps and Mock-ups
 1. Francisco opens his mobile phone and logins to the system using her mail address and password.
@@ -138,12 +137,12 @@
 ***
 ## Scenario 3.2 Speaking practice and feedback
 ### Steps and Mock-ups
-1. After a look at the exercise meterials such as vocabulary, writing, reading etc. he decides that he wants to make some speaking practice with a native.
+3. After a look at the exercise meterials such as vocabulary, writing, reading etc. he decides that he wants to make some speaking practice with a native.
 
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/3-categories.png)
 ***
-2. He looks up for a native English speaker(also an expert in English) and starts a conversation with someone who is native in English.
+4. He looks up for a native English speaker(also an expert in English) and starts a conversation with someone who is native in English.
 
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/4-people.png)
@@ -154,14 +153,16 @@
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/6.png)
 ***
-3. After 30 minutes, Francisco and the expert finishes the conversation. An evaluation panel opens up in front of both of them. They give each other feedback and evaluate themselves. Francisco likes the talk and give the expert 3 stars.
+5. After 30 minutes, Francisco and the expert finishes the conversation.
+6. An evaluation panel opens up in front of both of them.
+7. They give each other feedback and evaluate themselves. Francisco likes the talk and give the expert 3 stars.
 
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/7.png)
 ***
 ## Scenario 3.3 Grading essays
 ### Steps and Mock-ups
-1. In his Spanish page, he sees a writing exercise of a Spanish learner waiting to be reviewed and clicks to review it.
+8. After his speaking practice in English, he opens his Spanish page. He sees a writing exercise of a Spanish learner wating to be graded.
 
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/8.png)
@@ -169,14 +170,15 @@
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/9.png)
 ***
-2. He reads the essay, corrects the mistakes, give feedback and a grade. After that, he uploads the corrected and graded essay for the learner.
+9. He reads the essay, corrects the mistakes, give feedback and a grade.
+10. After that, he uploads the corrected and graded essay for the learner.
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/10.png)
 ***
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/11.png)
 ***
-3. He thinks he is done for today, he clicks exit and closes the application.
+11. He thinks he is done for today, he clicks exit and closes the application.
 
 ![log in](https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/docs/assets/mockup-3-images/12.png)
 ***
