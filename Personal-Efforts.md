@@ -88,5 +88,6 @@
 * Split the user diagrams and mock-ups to make them more understandable
 * Evaluated some parts of the work done by now
 * Wrote the executive summary with Ibrahim
+* Edited welcome page
 * Revised requirements and mock-ups of the project
 * Did some general reorganization and revision of the structure of the project
