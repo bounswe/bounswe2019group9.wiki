@@ -79,7 +79,7 @@
 * Attended to the re-creation of the class diagram, with Halit and Irem.
 * Compiled the questions of the team and asked to the customer. Then documented it, as Customer Meeting II, and shared with the group members by uploading to Github.
 
-### 6. Burhan Akkuş
+### 8. Emirhan Yasin Cetin
 * Found a beautifully written face recognition repo and shared it with team members
 * Created a personal wiki page of myself
 * Edited the Github wiki page with little icons to make it look better
