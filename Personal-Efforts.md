@@ -78,3 +78,15 @@
 * Created a user persona named *Gülkız Kızıltuğ* and created a scenario for that persona. After the feedback we received about making the scenarios atomic, split the scenario to three so each scenario is atomic and easier to understand.
 * Attended to the re-creation of the class diagram, with Halit and Irem.
 * Compiled the questions of the team and asked to the customer. Then documented it, as Customer Meeting II, and shared with the group members by uploading to Github.
+
+### 6. Burhan Akkuş
+* Found a beautifully written face recognition repo and shared it with team members
+* Created a personal wiki page of myself
+* Edited the Github wiki page with little icons to make it look better
+* Wrote a scenario about the user and persona in the project
+* Prepared the first version of class diagram with Irem and helped with its improvement
+* Split the user diagrams and mock-ups to make them more understandable
+* Evaluated some parts of the work done by now
+* Wrote the executive summary with Ibrahim
+* Revised requirements and mock-ups of the project
+* Did some general reorganization and revision of the structure of the project
