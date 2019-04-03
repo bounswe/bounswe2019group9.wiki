@@ -25,9 +25,10 @@
 3. Class content will be shared and followed more thoroughly.
 4. Work will be divided into smaller parts.
 5. Issues with dependencies will be given lower priority.
+6. Owners of Mockups and Scenarios will split their respective parts into seperate parts.   
+
  
 ## Action Items   
-  4. Owners of Mockups and Scenarios will split their respective parts into seperate parts.   
   
 | No. | Who                   | What                                          | Deadline | Prerequisite |  
 |  -: | :--------:            | :-------:                                                              |:------:| :---         |  
