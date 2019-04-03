@@ -17,3 +17,6 @@
 ### Design Patterns
 * [Source Making - Design Patterns](https://sourcemaking.com/design_patterns)
 * [Refactoring Guru - Design Patterns](https://refactoring.guru/design-patterns/)
+
+### Project Libre
+* [Homepage](https://www.projectlibre.com/product/projectlibre-open-source)
