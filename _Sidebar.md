@@ -7,6 +7,7 @@
 ## :page_with_curl: Assignments
 
 * ### Milestone Report
+  * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary)
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Efforts)
   * [Moving Forward](https://github.com/bounswe/bounswe2019group9/wiki/Moving-Forward)
 
