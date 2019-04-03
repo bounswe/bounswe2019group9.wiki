@@ -12,7 +12,7 @@ As a group of computer engineering students, we may have found a way of expressi
  <table style="width:100%">
   <tr>
     <td><a 
-        href="https://github.com/bounswe/   bounswe2019group9/wiki/Egemen-G%C3%B6l"><div><img 
+        href="https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l"><div><img 
         src="https://avatars0.githubusercontent.com/u/42511947?s=400&u=e29a61bf5dc32ee7c425d79edfe04adf41930602&v=4" 
         width="20%">
         <br>
