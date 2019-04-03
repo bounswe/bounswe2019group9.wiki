@@ -8,8 +8,8 @@
 4. Irem Uğuz  
 5. Egemen Göl
 6. Gamze Gülbahar
-7. Ali Ramazan Mert
-8. Burhan Can Akkuş (Notetaker)
+7. Ali Ramazan Mert (Notetaker)
+8. Burhan Can Akkuş 
 9. Emirhan Yasin Çetin
 10. Halit Özsoy
 
