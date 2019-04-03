@@ -10,7 +10,7 @@
 6. Gamze Gülbahar
 7. Ali Ramazan Mert
 8. Burhan Can Akkuş (Notetaker)
-9. Emirhan Çetin
+9. Emirhan Yasin Çetin
 10. Halit Özsoy
 
 ## Agenda  
