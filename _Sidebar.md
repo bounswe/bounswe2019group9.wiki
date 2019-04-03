@@ -6,6 +6,12 @@
 
 ## :page_with_curl: Assignments
 
+* ### [Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Project-Plan)
+  * [Discussion Board](https://docs.google.com/spreadsheets/d/1Aijbid6Hm0m7EgqCPQHrvIkaiII1wyq9kQkoVC_lToA/edit?usp=sharing)
+  * [Project Plan Sheet](https://docs.google.com/document/d/1p8WVxaHPHPFmkkK9OakyAB0THoOaQ8UaZxH7gsyUeCg/edit?usp=sharing)
+  * [Project Libre Folder on Repo]()
+  * [Chart of Project Plan]()
+
 * ### Milestone Report
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary)
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Efforts)
