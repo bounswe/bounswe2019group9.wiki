@@ -32,7 +32,7 @@
 |  -: | :--------:            | :-------:                                                              |:------:| :---         |  
 |   1 | Egemen               |  Create a project and give everyone editing right on ProjectLibre                            | 03 April 23.59 |              |  
 |   2  |Egemen | Add the photo to welcome page | 7 April 23:59
-|   3 | Everyone             |Create an account on ProjectLibre and share it with Ahmet|   03 April 23:59      |              |  
+|   3 | Everyone             |Create an account on ProjectLibre and share it with Egemen|   03 April 23:59      |              |  
 |   4 |  Egemen |Open a google doc for project document discussions |   03 April 23:59       |              |  
 |   5 |  Everyone |Check out other project plans in github |   05 April 20:00      |              |  
 |   6 |Halit | Set up final times for future project plan |   07 April 23:59       |              |  
