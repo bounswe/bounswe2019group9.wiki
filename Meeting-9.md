@@ -15,8 +15,8 @@
 
 ## Agenda  
 1. Talk about agenda creation issue from Meeting 2. 
-  
-  
+2. Talk about the workload given for each person. Also talk about the excuses of the people who didn't completed their work.
+
 ## Notes  
 1. 
   
