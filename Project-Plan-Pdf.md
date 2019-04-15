@@ -1,0 +1,1 @@
+You can get the project plan from [here](https://github.com/bounswe/bounswe2019group9/blob/master/deliverables/Project_Plan/project_plan_g9.pdf).
