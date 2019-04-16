@@ -10,7 +10,7 @@
 6.
 
 ## Agenda  
-1. 
+1. Talk about the APIs, IDEs and Frameworks. 
 2. 
 3. 
 4.
