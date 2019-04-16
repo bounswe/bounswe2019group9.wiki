@@ -91,3 +91,14 @@
 * Edited welcome page
 * Revised requirements and mock-ups of the project
 * Did some general reorganization and revision of the structure of the project
+
+### 9. Egemen Göl
+* Documented one of my favourite project's repository, published it on our wiki page.
+* Created a personal wiki page, added a photograph of myself and contact info.
+* Created the Requirements document with team members, compiled it from different sources such as customer meeting, assignment document and collective knowledge.
+* Created a Resources page for shared library of information.
+* Held Meeting Notes for two of the meetings.
+* Wrote two reviews of Use Case Diagram, moving us towards better understanding the customer's wishes.
+* Evaluated and listed the status of our Deliverables for the Milestone.
+* Created the Welcome Page.
+* Created the correct mediums with collaboration tools for Project Plan. We are using Google Docs, Google Sheets and Project Libre. 
