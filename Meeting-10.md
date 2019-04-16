@@ -36,10 +36,11 @@
 |4|Everyone|Everyone will learn sqlite at a basic level.|22.04.2019| None|
 |5|Gamze | Study an API that have text-to-speech functionality and develop it.  |22.04.2019| None|
 |6|Ali | Study an API that have speech-to-text functionality and develop it.  |22.04.2019| None|
-|7|İbrahim |  Study an API that have word of the day (or quote) functionality and develop it. |22.04.2019| None|
+|7|Ahmet|  Study an API that have word of the day (or quote) functionality and develop it. |22.04.2019| None|
 |8|Egemen | Study an API that have inappropriate word detection functionality and develop it.  |22.04.2019| None|
 |9|Emirhan | Study an API that have tag detection from the text functionality and develop it.  |22.04.2019| None|
 |10|Halit | Study an API that have translate functionality and develop it.  |22.04.2019| None|
 |11|Burhan | Study an API that have language detection according to location functionality and develop it.  |22.04.2019| None|
 |12|İrem| Study an API that have object detection (photo to foreign text) functionality and develop it.  |22.04.2019| None|
 |12|Arda| Study an API that have random multimedia recommendation functionality and develop it.  |22.04.2019| None|
+|13|İbrahim | Study an API that have language detection functionality and develop it.  |22.04.2019| None|
