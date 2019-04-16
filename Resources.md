@@ -20,3 +20,6 @@
 
 ### Project Libre
 * [Homepage](https://www.projectlibre.com/product/projectlibre-open-source)
+
+### API Research
+* [Insomnia](https://insomnia.rest/)

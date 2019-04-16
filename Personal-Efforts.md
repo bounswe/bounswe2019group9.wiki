@@ -92,7 +92,22 @@
 * Revised requirements and mock-ups of the project
 * Did some general reorganization and revision of the structure of the project
 
-### 9. Egemen Göl
+=======
+### 9. Arda Barış Budak 
+
+* Found a github Repo I like and wrote about it on the wiki.
+* Created a wiki page describing myself.
+* Attended the customer meeting, took notes and make explanations about them to the team in meeting.
+* Created a mockup for Emirhan's scenario.
+* Attended the PS about diagrams and make explanations about them to the team in the meeting.
+* Attended the PS about diagrams and make explanations about them to the team in the meeting.
+* Created first version of sequence diagrams with Burhan and Ali.
+* Attended the customer meeting and asked questions about the requirements, then shared the answers with the team.
+* Helped in creating the final version of sequence diagrams.
+
+>>>>>>> 3e7321f6175a4aaca75c153b674e62e9f50c0027
+
+### 10. Egemen Göl
 * Documented one of my favourite project's repository, published it on our wiki page.
 * Created a personal wiki page, added a photograph of myself and contact info.
 * Created the Requirements document with team members, compiled it from different sources such as customer meeting, assignment document and collective knowledge.
