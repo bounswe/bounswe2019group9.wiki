@@ -43,4 +43,4 @@
 |11|Burhan | Study an API that have language detection according to location functionality and develop it.  |22.04.2019| None|
 |12|İrem| Study an API that have object detection (photo to foreign text) functionality and develop it.  |22.04.2019| None|
 |12|Arda| Study an API that have random multimedia recommendation functionality and develop it.  |22.04.2019| None|
-|13|İbrahim | Study an API that have language detection functionality and develop it.  |22.04.2019| None|
+|13|İbrahim | Study an API that have language detection functionality and develop it.  |29.04.2019| None|
