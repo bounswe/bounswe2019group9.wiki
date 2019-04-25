@@ -86,4 +86,6 @@ As a group of computer engineering students, we may have found a way of expressi
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2019group9/master/assets_misc/group_photo.JPG" width="100%" alt="group photo">
+<a href="https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/misc/group_photo.JPG" target="_blank">
+    <img src="https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/misc/group_photo.JPG" width="100%" alt="group photo">
+</a>

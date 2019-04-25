@@ -92,7 +92,6 @@
 * Revised requirements and mock-ups of the project
 * Did some general reorganization and revision of the structure of the project
 
-=======
 ### 9. Arda Barış Budak 
 
 * Found a github Repo I like and wrote about it on the wiki.
@@ -104,8 +103,6 @@
 * Created first version of sequence diagrams with Burhan and Ali.
 * Attended the customer meeting and asked questions about the requirements, then shared the answers with the team.
 * Helped in creating the final version of sequence diagrams.
-
->>>>>>> 3e7321f6175a4aaca75c153b674e62e9f50c0027
 
 ### 10. Egemen Göl
 * Documented one of my favourite project's repository, published it on our wiki page.
