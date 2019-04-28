@@ -1,5 +1,5 @@
 
-# Meeting 10 - 10 April 2019 19.00 - 20.50 ~ BM Lounge  
+# Meeting 10 - 16 April 2019 19.00 - 20.50 ~ BM Lounge  
   
 ## Participants  
 1. Arda Budak
