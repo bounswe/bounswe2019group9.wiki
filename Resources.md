@@ -23,3 +23,4 @@
 
 ### API Research
 * [Insomnia](https://insomnia.rest/)
+* [DjangoGirls Tutorial](https://tutorial.djangogirls.org/en/)
