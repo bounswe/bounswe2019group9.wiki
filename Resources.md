@@ -23,3 +23,8 @@
 
 ### API Research
 * [Insomnia](https://insomnia.rest/)
+* [DjangoGirls Tutorial](https://tutorial.djangogirls.org/en/)
+* [DjangoProject Tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
+
+### DevOps
+* [TravisCI & Amazon EC2 Deployment](https://medium.com/@itsdavidthai/comprehensive-aws-ec2-deployment-with-travisci-guide-7cafa9c754fc)
