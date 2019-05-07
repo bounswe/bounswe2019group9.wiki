@@ -26,12 +26,12 @@
   
 | No. | Who | What | Deadline | Prerequisite |  
 |  -: | :--------:| :-------: |:------:| :---|  
-|1|Ibrahim | Evaluation of the ​status​ of deliverables | 10.05.2019 23:59|
-|2|Irem| Executive summary | 10.05.2019 23:59 | 
-|3|Gamze| Project Plan |12.05.2019 23:59|
+|1|İbrahim | Evaluation of the ​status​ of deliverables | 10.05.2019 23:59|
+|2|İrem| Executive summary | 10.05.2019 23:59 | 
+|3|Gamze| Project Plan |10.05.2019 23:59|
 |4|Burhan| Evaluation of the tools and processes |10.05.2019 23:59|
 |5|Ahmet| Compiling the whole Milestone and API documentation | 12.05.2019 23:59 | Everything here
 |6|Arda| List and status of deliverables |10.05.2019 23:59|
 |7|Everyone| API documentation| 10.05.2019 23:59
-|8|Everyone| summary of work done by each team member (in tabular format) |10.05.2019 23:59|
-|9|Egemen| make a pull request for your API| | 
+|8|Everyone| Summary of work done by each team member (in tabular format) |10.05.2019 23:59|
+|9|Egemen| Making a pull request to add his API to main branch | 
