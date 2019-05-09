@@ -6,7 +6,7 @@ The respond you get will, of course, differ every day.
 ## Usage
 
 ---
-`randomword/en`
+`wordoftheday/en`
 ```json
 {
 	"word": "Efficient",
@@ -15,7 +15,7 @@ The respond you get will, of course, differ every day.
 ```
 ---
 
-`randomword/tr`
+`wordoftheday/tr`
 ```json
 {
 	"word": "Niyet",
@@ -23,7 +23,7 @@ The respond you get will, of course, differ every day.
 }
 ```
 ---
-`randomword/aq`
+`wordoftheday/aq`
 ```
 NO SUCH LANGUAGE AVAILABLE
 ```
