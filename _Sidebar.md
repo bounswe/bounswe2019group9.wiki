@@ -17,6 +17,9 @@
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Efforts)
   * [Moving Forward](https://github.com/bounswe/bounswe2019group9/wiki/Moving-Forward)
 
+* ### Milestone Report II
+  * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Work)
+
 * ### [Assignment 7](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7)
   * [Arda Documentation](https://github.com/bounswe/bounswe2019group9/wiki/arda-Documentation)
 
