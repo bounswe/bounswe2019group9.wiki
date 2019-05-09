@@ -18,7 +18,7 @@
   * [Moving Forward](https://github.com/bounswe/bounswe2019group9/wiki/Moving-Forward)
 
 * ### [Assignment 7](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7)
-  * [API Documentation](https://github.com/bounswe/bounswe2019group9/wiki/arda-Documentation)
+  * [Arda Documentation](https://github.com/bounswe/bounswe2019group9/wiki/arda-Documentation)
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group9/wiki/Class-Diagram)
