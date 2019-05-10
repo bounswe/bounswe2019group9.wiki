@@ -26,3 +26,15 @@
 |İbrahim| Completed the part of the api which is ‘languagedetection’. | API Implementation |
 |İbrahim| Fixed some bugs related to ‘languagedetection’ api. Added documentation. | API Implementation |
 |İbrahim| Wrote reviews to other team members' pull requests. | API Implementation |
+
+### 4. Ali Ramazan Mert
+| Member | Work | Deliverable |  
+|  -: | :--------:| :---|  
+|Ali| Taken the notes of meeting 8 | Meeting Notes | 
+|Ali| Gave the idea of documenting the plan's entries before actually making it in the meeting. | Project Plan |
+|Ali| Helped fixing and rearranging the project plan according to the given feedback. | Project Plan |
+|Ali| Learned about RESTful API's and how to make use of them | API Implementation |
+|Ali| Implemented a text to speech converting project using an api | API Implementation |
+|Ali| Wrote a documentation for texttospeech | API Implementation |
+|Ali| Prepared the personal milestone report for the milestone 2 | API Implementation |
+|Ali| Wrote reviews to other team members' pull requests. | API Implementation |
