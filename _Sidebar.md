@@ -20,6 +20,8 @@
 * ### Milestone Report II
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Work)
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary-2)
+  * [Evaluation of deliverables](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-deliverables---II)
+
 
 * ### [Assignment 7](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7)
   * [Arda Documentation](https://github.com/bounswe/bounswe2019group9/wiki/arda-Documentation)
