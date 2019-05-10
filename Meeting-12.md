@@ -2,7 +2,7 @@
 # Meeting 12 - 07 May 2019 19.00 - 20:10  BM Lounge  
   
 ## Participants  
-1. Arda Budak(Taken the meeting notes)
+1. Arda Budak(Took the meeting notes)
 2. İrem Uğuz
 3. Burhan Akkuş
 4. İbrahim Kaplan
