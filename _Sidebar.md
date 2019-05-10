@@ -21,6 +21,7 @@
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Work)
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary-2)
   * [Evaluation of deliverables](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-deliverables---II)
+  * [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-Tools-and-Processes)
 
 
 * ### [Assignment 7](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7)
