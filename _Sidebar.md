@@ -26,7 +26,7 @@
 
 
 * ### [Assignment 7](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7)
-  * [Arda Documentation](https://github.com/bounswe/bounswe2019group9/wiki/arda-Documentation)
+  * [Arda Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Movie-Recommendation-Documentation)
   * [Ahmet Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Ahmet-documentation--word-of-the-day)
   * [İrem Documentation](https://github.com/bounswe/bounswe2019group9/wiki/%C4%B0rem-Documentation)
 
