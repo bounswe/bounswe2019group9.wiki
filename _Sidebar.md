@@ -30,6 +30,7 @@
   * [Ahmet Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Ahmet-documentation--word-of-the-day)
   * [İrem Documentation](https://github.com/bounswe/bounswe2019group9/wiki/%C4%B0rem-Documentation)
   * [Burhan Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Burhan-Documentation)
+  * [İbrahim Documentation](https://github.com/bounswe/bounswe2019group9/wiki/İbrahim's-Documentation)
 
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
