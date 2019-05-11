@@ -6,7 +6,7 @@ The work done before our first Milestone can be found in the [Milestone 1 report
 
 The project plan is the diagram that we plan what we have done and what we will be doing in the next steps of our project. The project plan is a dynamic deliverable as the project evolves, the project plan gets updated too. 
 
-Our API implementation has currently 6 mini API functionalities in it: Object detection, movie recommender, language detection, word of the day, translation and inappropriate word detection.
+Our API implementation has currently 7 mini API functionalities in it: Object detection, movie recommender, language detection, word of the day, translation, text to speech and inappropriate word detection.
 
 For the future, we are planning to add a front-end to all the API functionalities. Also, as a group, we decided to learn about Web and Android basics to be able to implement the whole project. After learning the basics, we will be forming sub-teams for Web, Android and backend. Then we will be implementing the project. Our far future plans are not exactly determined yet but those are our main expectation from the future.
 
