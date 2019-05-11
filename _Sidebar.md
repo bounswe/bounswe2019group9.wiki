@@ -20,6 +20,7 @@
 * ### Milestone Report II
   * [Personal Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Work)
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary-2)
+  * [List and Status of deliverables](https://github.com/bounswe/bounswe2019group9/wiki/List-and-Status-of-Deliverables-II)
   * [Evaluation of deliverables](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-deliverables---II)
   * [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-Tools-and-Processes)
 
