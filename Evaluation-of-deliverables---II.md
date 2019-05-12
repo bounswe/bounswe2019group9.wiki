@@ -9,5 +9,5 @@
 
 * The overall structure of the API seems fine. It works end-to-end, from the opening the issue to merging the pull request. But also it has some deficiencies. 
 * The functionalities of the API has no front-end part (except translation part), they only return json file. There should be a simple front-end part which can show the functionality of that part.
-* There should be 10 functionalities but it seems only 5 functionality exist. Other parts should be added. 
+* There should be 10 functionalities but it seems only 9 functionality exist. The last one should be added. 
 * The number of test cases can be increased. 
