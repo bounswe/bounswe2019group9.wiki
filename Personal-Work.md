@@ -38,3 +38,12 @@
 |Ali| Wrote a documentation for texttospeech | API Implementation |
 |Ali| Prepared the personal milestone report for the milestone 2 | API Implementation |
 |Ali| Wrote reviews to other team members' pull requests. | API Implementation |
+
+### 5. Burhan Akkuş
+| Member | Work | Deliverable |  
+|  -: | :--------:| :---|  
+|Burhan| Added Week 8 to project plan | Project Plan | 
+|Burhan| Implemented the api about language prediction | API Implementation |
+|Burhan| Write a test for the language prediction API| API Implementation |
+|Burhan| Added the documentation of the language predicion API| API Implementation | 
+|Burhan| Wrote evaluation of processes and tools used on project until this point | Milestone II | 
