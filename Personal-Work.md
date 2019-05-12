@@ -80,3 +80,17 @@
 |Burhan| Write a test for the language prediction API| API Implementation |
 |Burhan| Added the documentation of the language predicion API| API Implementation | 
 |Burhan| Wrote evaluation of processes and tools used on project until this point | Milestone II | 
+
+### 8. Emirhan Yasin Cetin
+| Member | Work | Deliverable |  
+|  -: | :--------:| :---|
+|Emirhan| Added notes to project plan | Project Plan |
+|Emirhan| Wrote executive summary in the 1st Milestone Report. | Milestone Report | 
+|Emirhan| Wrote the second part of the evaluation of deliverables in Milestone Report II | Milestone Report | 
+|Emirhan| Made some research about APIs, sqlite, AWS, REST, Django and their different kinds of implementations. | API Implementation |
+|Emirhan| Implemented a Django project 'Music Suggester' in my own repository. | API Implementation |
+|Emirhan| Pushed 'Music Suggester' app to our repository and wrote tests for it. | API Implementation |
+|Emirhan| Fixed and edited my app by suggestions and reviews of my teammates | API Implementation |
+|Emirhan| Added the documentation of 'Music Suggester' API.| API Implementation |
+|Emirhan| Made research and implementations about Amazon AWS | API Implementation |
+|Emirhan| Summarized my personal efforts | Milestone Report |
