@@ -49,3 +49,13 @@
 |Arda| Implemented tests for the movie recommendation functionality | API Implementation|
 |Arda| Wrote documentation for the movie recommendation functionality | API Implementation|
 |Arda| Prepared List and Status of deliverables part of the report | Milestone Report II|
+
+### 6. Halit Özsoy
+| Member | Work | Deliverable |
+| -: | :------: | :-- |
+| Halit Özsoy | Fixed durations & dates of the existing tasks with Burhan | Project Plan |
+| Halit Özsoy | Made lots of research about primarily on AWS, Django, CICD (Travis-CodeDeploy) | API |
+| Halit Özsoy | Created initial skeleton Django project<br><br>Implemented a method for adding secret keys<br><br> Separated settings into production and local (used inheritance)<br><br>Explained how to add new apps and secrets to the skeleton on a Readme file<br><br>Created a sample app called Polls to the skeleton| API Implementation |
+| Halit Özsoy | Created an EC2 instance prepared it for deployment<br><br>Created a TravisCI Configuration, connected it to CodeDeploy<br><br>Created start/stop/restart bash scripts<br><br>Took bounswe2019group9.tk free domain and configured its DNS via Cloudflare<br><br>Configured nginx as reverse proxy, serving static files separately in production mode<br><br>Configured uwsgi to deploy Django App in production mode<br><br>Installed MySQL(MariaDB) to be used in production mode | API-URL / CICD / DevOps |
+| Halit Özsoy | Researched translation APIs, (Google/Yandex/Azure)<br><br>Implemented Django App, `translate` that supports both JSON input-output and standard FORM data<br><br>Created a simple frontend for `translate app`<br><br>Created a simple documentation for translation feature<br><br>Implemented useful tests to `translate` app for both frontend and model validation | API Implementation |
+| Halit Özsoy | Created a `home` app that lists demo links for all the apps inside<br><br>Reviewed others' pull requests<br><br>Bug fixes to others' apps whenever necessary | API Implementation |
