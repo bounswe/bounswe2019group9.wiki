@@ -1,7 +1,17 @@
 ## Team Member Efforts
 ### 1. Ahmet Gedemenli
-* Lorem ipsum.
-* Lorem.
+| Member | Work | Deliverable |  
+|  -: | :--------:| :---|
+|Ahmet| Taken the notes of Meeting 10. | Meeting notes |
+|Ahmet| Contributed to the evaluation of project repo part in the 1st Milestone Report. | Milestone Report | 
+|Ahmet| Added week-1 activities to the project plan sheet. | Project Plan | 
+|Ahmet| Made some research about APIs, Django and their different kinds of implementations. | API Implementation |
+|Ahmet| Implemented a Django project 'The Word Of The Day' in my own repository. | API Implementation |
+|Ahmet| Pushed 'The Word Of The Day' app to our repository and wrote tests for it. | API Implementation |
+|Ahmet| Fixed and edited my app by suggestions and reviews of my teammates | API Implementation |
+|Ahmet| Added the documentation of 'The Word Of The Day' API.| API Implementation |
+|Ahmet| Wrote reviews to other team members' pull requests. | API Implementation |
+|Ahmet| Edited the contributions of other members and compiled the whole milestone report with API documentation. | Milestone Report |
 
 ### 2. İrem Uğuz
 | Member | Work | Deliverable |  
