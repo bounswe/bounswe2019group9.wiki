@@ -103,3 +103,6 @@
 | Gamze | Updated project plan according to feedback. | Project Plan | 
 | Gamze | Added works of the milestone reports and project plan to project plan. | Project Plan |
 | Gamze | Contributed to Ibrahim's evaluation of the project plan for second Milestone report. |Milestone Report |
+| Gamze | Wrote the evaluation of the project plan  and API implementation for second Milestone report. |Milestone Report |
+| Gamze | Research on the RESTful API's. |API Implementation |
+
