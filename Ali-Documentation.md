@@ -7,18 +7,18 @@ This is an app that returns an audio file and downloads it when the text to be c
 ---
 `texttospeech/en/Hello`
 ```
-speech.wav(voice of a person saying 'Hello') appers on the browser ready to play and gets downloaded
+speech.wav(voice of a person saying 'Hello') appears on the browser ready to play and gets downloaded
 ```
 ---
 
 `texttospeech/fr/Bonjour`
 ```
-speech.wav(voice of a person saying 'Bonjour') appers on the browser ready to play and gets downloaded
+speech.wav(voice of a person saying 'Bonjour') appears on the browser ready to play and gets downloaded
 ```
 ---
 `texttospeech/es/Hola`
 ```
-speech.wav(voice of a person saying 'Hola') appers on the browser ready to play and gets downloaded
+speech.wav(voice of a person saying 'Hola') appears on the browser ready to play and gets downloaded
 ```
 ---
 `texttospeech/invalidlanguage/text`
