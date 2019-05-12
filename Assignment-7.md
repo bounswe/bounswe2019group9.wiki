@@ -2,8 +2,6 @@
 
 The description can be found [here](https://github.com/bounswe/bounswe2019group9/raw/documentation/docs/Assignment07_APIImplementation.pdf). 
 
-Documentation of the API can be found [here](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7-Documentation)
-
 ## [`practice-app` folder in master branch](https://github.com/bounswe/bounswe2019group9/tree/master/practice-app)
 
 *  Newly added features should be initially created in separate branches and tested locally.
