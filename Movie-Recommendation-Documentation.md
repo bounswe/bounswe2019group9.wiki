@@ -13,5 +13,3 @@ Url extension: `/rec/<language_name>`
 ```
 
 language_name should be one of `en, de, tr`  for English, German, and Turkish respectively.
-
-But currently, it isn't guaranteed to work for German and Turkish.
