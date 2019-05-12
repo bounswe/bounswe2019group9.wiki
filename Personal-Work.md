@@ -13,6 +13,7 @@
 |İrem| Write a test for the object detection API| API Implementation |
 |İrem| Added the documentation of the object detection API| API Implementation | 
 |İrem| Taken the notes of Meeting 9 | Meeting notes |
+|İrem| Wrote the executive summary for the Milestone report 2| Milestone Report|
 |İrem| Attended the lectures|-|
 
 ### 3. İbrahim Can Kaplan
