@@ -1,12 +1,24 @@
-## Language Detection from IP
+# Practice-App / burhan App
 
-Returns predicted language of IP.
+This API predicts a user's language based on her IP address.
 
-## Usage
-Url extension: `<ip>` to get language of the ip or 'check' to get Language of the requester.
+## Endpoints
 
+### `GET ass7.bounswe2019group9.tk/burhan/check`
+   * Returns requester's ip and predicted language
+
+### `GET ass7.bounswe2019group9.tk/burhan/<ip>`
+   * Returns predicted language of <ip>
+
+* When successful returns a response as such: (StatusCode: 200)
 ```json
-{"ip": "193.140.194.16", "Language": "Turkish"}
+{"ip": "193.140.194.16",
+ "Language": "Turkish"}
 ```
 
-Language is returned as the name of the Language in English, can be returned in Native Language too but requires some special character handling. So it is returned in English for now.
+* When given ip is not legit or not found in the system it returns a response as such: (StatusCode: 404)
+```json
+{"ip": "null", "Language": "null"}
+```
+
+* _in such case you should contact the developer._
