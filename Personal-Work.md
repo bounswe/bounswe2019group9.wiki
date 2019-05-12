@@ -39,11 +39,13 @@
 |Ali| Prepared the personal milestone report for the milestone 2 | API Implementation |
 |Ali| Wrote reviews to other team members' pull requests. | API Implementation |
 
-### 5. Burhan Akkuş
+### 5. Arda Barış Budak
 | Member | Work | Deliverable |  
 |  -: | :--------:| :---|  
-|Burhan| Added Week 8 to project plan | Project Plan | 
-|Burhan| Implemented the api about language prediction | API Implementation |
-|Burhan| Write a test for the language prediction API| API Implementation |
-|Burhan| Added the documentation of the language predicion API| API Implementation | 
-|Burhan| Wrote evaluation of processes and tools used on project until this point | Milestone II | 
+|Arda| Wrote two items in the evaluation of project repo part in the 1st Milestone Report| Milestone Report | 
+|Arda| Added what we did in week 4 to the project plan document in ProjectLibre | Project Plan |
+|Arda| Added the future part of the project plan based on the ideas written in project plan discussion document and assigned dates to them.| Project Plan |
+|Arda| Implemented movie recommendation functionality for the API using OMDB API | API Implementation|
+|Arda| Implemented tests for the movie recommendation functionality | API Implementation|
+|Arda| Wrote documentation for the movie recommendation functionality | API Implementation|
+|Arda| Prepared List and Status of deliverables part of the report | Milestone Report II|
