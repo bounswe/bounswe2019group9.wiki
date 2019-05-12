@@ -5,7 +5,7 @@
 |Ahmet| Taken the notes of Meeting 10. | Meeting notes |
 |Ahmet| Contributed to the evaluation of project repo part in the 1st Milestone Report. | Milestone Report | 
 |Ahmet| Added week-1 activities to the project plan sheet. | Project Plan | 
-|Ahmet| Made some research about APIs, Django and their different kinds of implementations. | API Implementation |
+|Ahmet| Made some research about APIs, sqlite, AWS, REST, Django and their different kinds of implementations. | API Implementation |
 |Ahmet| Implemented a Django project 'The Word Of The Day' in my own repository. | API Implementation |
 |Ahmet| Pushed 'The Word Of The Day' app to our repository and wrote tests for it. | API Implementation |
 |Ahmet| Fixed and edited my app by suggestions and reviews of my teammates | API Implementation |
