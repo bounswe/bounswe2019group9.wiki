@@ -1,9 +1,12 @@
 ## Project Plan 
 
-* The start and finish dates of the tasks are not stated properly. It seems that some tasks (e.g Mock-up) will finish at 2021. According to it, the duration of the tasks are wrong. (e.g 543 days for Mock-up)
+* The project plan has been helpful for observing the overall view and progress of our project. 
+* The start and finish dates of the tasks were not stated properly. We tried and fixed this problem as much as possible. Due to the date problem of Project Libre, those dates on it may not be the actual dates.
 * In overall, most of the tasks stated in correct order but a few tasks are missing. For example, after getting feedback from customers, we nearly recreated the sequence diagrams.
-* Milestones are not stated in the plan. Adding milestones will be better for future use.
+* Milestones are included in the plan. 
 * Adding additional predecessors while defining new tasks will be better. For example, in Implementation/Android/Testing part should have a predecessor like Implementation/Android/Functional Implementation .
+
+
 
 ## API Implementation 
 
