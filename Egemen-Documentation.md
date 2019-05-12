@@ -1,7 +1,9 @@
 ### _6.8. Inappropriate Word Detection_
 ---
 For your questions, please contact the developer, [Egemen Gol](https://github.com/bounswe/bounswe2019group9/wiki/Egemen-G%C3%B6l)
+
 Swear detection in english language.
+
 Url extension: `/noswear/plain/<text>` or `/noswear/json/<text>`
 
 ##### Example
