@@ -2,7 +2,7 @@
 ### 1. Ahmet Gedemenli
 | Member | Work | Deliverable |  
 |  -: | :--------:| :---|
-|Ahmet| Taken the notes of Meeting 10. | Meeting notes |
+|Ahmet| Taken the notes of Meeting 11. | Meeting notes |
 |Ahmet| Contributed to the evaluation of project repo part in the 1st Milestone Report. | Milestone Report | 
 |Ahmet| Added week-1 activities to the project plan sheet. | Project Plan | 
 |Ahmet| Made some research about APIs, sqlite, AWS, REST, Django and their different kinds of implementations. | API Implementation |
@@ -94,3 +94,12 @@
 |Emirhan| Added the documentation of 'Music Suggester' API.| API Implementation |
 |Emirhan| Made research and implementations about Amazon AWS | API Implementation |
 |Emirhan| Summarized my personal efforts | Milestone Report |
+
+### 9. Gamze Gülbahar
+| Member | Work | Deliverable |  
+|  -: | :--------:| :---|
+|Gamze| Taken the notes of Meeting 10. | Meeting notes |
+| Gamze | Wrote the evaluation of class diagram in the 1st Milestone Report. | Milestone Report | 
+| Gamze | Updated project plan according to feedback. | Project Plan | 
+| Gamze | Added works of the milestone reports and project plan to project plan. | Project Plan |
+| Gamze | Contributed to Ibrahim's evaluation of the project plan for second Milestone report. |Milestone Report |
