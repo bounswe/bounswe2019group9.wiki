@@ -3,7 +3,7 @@
 Returns name and year of a random movie. 
 
 ## Usage
-Url extension: `/rec/<language_name>`
+Url extension: `/rec/<language_code>`
 
 ```json
 {
@@ -12,4 +12,4 @@ Url extension: `/rec/<language_name>`
 }
 ```
 
-language_name should be one of `en, de, tr`  for English, German, and Turkish respectively.
+language_code should be one of `en, de, tr`  for English, German, and Turkish respectively.
