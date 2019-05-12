@@ -1,7 +1,7 @@
 ## Project Plan 
 
 * During the process, we're substantially assisted by the project plan. To better see the general going of our work.
-* The work flow seems good. 
+* The workflow seems good. 
 * After feedback, missing tasks are added. 
 
 ## API Implementation 
