@@ -60,3 +60,13 @@
 | Halit Özsoy | Created an EC2 instance prepared it for deployment<br><br>Created a TravisCI Configuration, connected it to CodeDeploy<br><br>Created start/stop/restart bash scripts<br><br>Took bounswe2019group9.tk free domain and configured its DNS via Cloudflare<br><br>Configured nginx as reverse proxy, serving static files separately in production mode<br><br>Configured uwsgi to deploy Django App in production mode<br><br>Installed MySQL(MariaDB) to be used in production mode | API-URL / CICD / DevOps |
 | Halit Özsoy | Researched translation APIs, (Google/Yandex/Azure)<br><br>Implemented Django App, `translate` that supports both JSON input-output and standard FORM data<br><br>Created a simple frontend for `translate app`<br><br>Created a simple documentation for translation feature<br><br>Implemented useful tests to `translate` app for both frontend and model validation | API Implementation |
 | Halit Özsoy | Created a `home` app that lists demo links for all the apps inside<br><br>Reviewed others' pull requests<br><br>Bug fixes to others' apps whenever necessary | API Implementation |
+
+
+### 7. Burhan Akkuş
+| Member | Work | Deliverable |  
+|  -: | :--------:| :---|  
+|Burhan| Added Week 8 to project plan | Project Plan | 
+|Burhan| Implemented the api about language prediction | API Implementation |
+|Burhan| Write a test for the language prediction API| API Implementation |
+|Burhan| Added the documentation of the language predicion API| API Implementation | 
+|Burhan| Wrote evaluation of processes and tools used on project until this point | Milestone II | 
