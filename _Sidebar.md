@@ -34,6 +34,7 @@
   * [İbrahim Documentation](https://github.com/bounswe/bounswe2019group9/wiki/İbrahim's-Documentation)
   * [Halit's Translate Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Halit's-Translate-Documentation)
   * [Ali Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Ali-Documentation)
+  * [Emirhan Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Emirhan%60s-Music-Suggester-Documentation)
 
 
 * ### [Assignment 4](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-4)
