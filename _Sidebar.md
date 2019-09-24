@@ -25,6 +25,7 @@
   * [Evaluation of deliverables-continued](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-deliverables-II---continued)
   * [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-Tools-and-Processes)
 
+* ### [Kickoff Tasks](https://github.com/bounswe/bounswe2019group9/wiki/Kickoff-Tasks)
 
 * ### [Assignment 7](https://github.com/bounswe/bounswe2019group9/wiki/Assignment-7)
   * [Arda Documentation](https://github.com/bounswe/bounswe2019group9/wiki/Movie-Recommendation-Documentation)
