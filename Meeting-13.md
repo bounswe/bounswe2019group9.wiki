@@ -18,6 +18,7 @@
 2. What will be the tech stack?
 3. How will we divide the work?
 4. What is our plan? If possible, in weekly basis.
+5. Refactoring our wiki, separate old and new material for clarity.
 
 ## Notes
 1. 
