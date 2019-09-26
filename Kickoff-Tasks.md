@@ -1,5 +1,5 @@
 ### Description
-```
+
 HW1: Setup, Review, and Revision
 
 First, make sure all your team members have access to your project repository. If you wish to add new people to your repository, please gather the GitHub usernames of the newcomers and send them to us over Piazza in a single post, so that we can add them for you.
@@ -21,7 +21,7 @@ Therefore, it is crucial that the requirements are agreed upon by your team and 
 4) Track your personal tasks & estimated and actual effort.
 
 All updates must be committed to your project repository.
-```
+
 ### Progress
 
 Done -- :heavy_check_mark:, Empty -- :o:
