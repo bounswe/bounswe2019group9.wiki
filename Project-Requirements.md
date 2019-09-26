@@ -45,11 +45,11 @@
       - 1.1.1.1.1.1. Guest users can access 5 exercises for each type of learning materials(except writing) before being prompted for registering.
     - **1.1.1.1.2. Registered Users**
       - 1.1.1.1.2.1. These users should access to materials anytime and anywhere.
-      - 1.1.1.1.2.2. The users who want to start from higher level, shall take a proficiency exam.
+      - 1.1.1.1.2.2. The users who want to start from higher level, shall take a proficiency exam. Users shall be able to see their exam results and see the content of corresponding level of their scores.
       - 1.1.1.1.2.3. After every question, the users shall be able to see the correct answer.
       - 1.1.1.1.2.4. Users shall be able to send their essays to other users for grading. Grading includes feedback as well as grade.
       - 1.1.1.1.2.5. If two users interact, they shall be able to rate and comment on each other.
-      - 1.1.1.1.2.6. Users shall be able to see the progress of their learning such as completed exercises, grade achievements for each language.
+      - 1.1.1.1.2.6. Users shall be able to see their learning process such as completed exercises, grade achievements for each language.
       - 1.1.1.1.2.7. Users should be able to upload their suggestion of some learning materials, with suggested tags included.
       - 1.1.1.1.2.8. Users should be able to declare whether they want to review essays or not.
       - 1.1.1.1.2.9. Users should be able to report inappropriate behaviours and sensitive content.
@@ -60,17 +60,16 @@
 
   * **1.1.2. Communication**
     - 1.1.2.1. Users shall be able to communicate over a messaging channel.
-      - 1.1.2.1.1. Two users can use the messaging service if and only if one sends a request for communication and the other one accepts.
+      - 1.1.2.1.1. Two users can use the messaging service if and only if one sends a request for communication and the other one accepts. Users shall be able to see their message requests and accept or reject them.
 
   * **1.1.3. Login and Sign-up**
     - 1.1.3.1. Unregistered users shall be able to register after giving the necessary information.
       - 1.1.3.1.1. Users shall give their email address while registering.
       - 1.1.3.1.2. Users shall give their names while registering.
-      - 1.1.3.1.3. Users shall create a unique username when registering to the system.
-      - 1.1.3.1.4. Users shall set up a password while registering to the system.
+      - 1.1.3.1.3. Users shall set up a password while registering to the system.
     - 1.1.3.2. Registered users shall be able to login to the system.
       - 1.1.3.2.1. Users shall be able to login to the system using their email address and their passwords.
-      - 1.1.3.2.2. The users that had forgotten their passwords shall be able to set up a new password.
+      - 1.1.3.2.2. The users that had forgotten their passwords shall be able to set up a new password with a verification e-mail.
 
 
 ### 1.2. System Requirements
@@ -98,7 +97,7 @@
   * **1.2.8. Searching**
     - 1.2.8.1 The system shall support two types of search: basic and advanced.
     - 1.2.8.1.1. Basic search only uses keywords for searching.
-    - 1.2.8.1.2. Advanced search shall filter the content by topic, difficulty, scope, tag and type.
+    - 1.2.8.1.2. Advanced search shall filter the content by difficulty, tag and type.
   * **1.2.9. Tagging**
     - 1.2.9.1 The system should provide a set of tags with every content which informs the user about the topics that discussed.
     - 1.2.9.2 The tags should be able to be suggested to be altered by the users, administrators shall verify the suggested tags.
@@ -110,7 +109,7 @@
 - 2.1.2.  The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
 - 2.1.3. System shall be protected against SQL injection.
 - 2.1.4. System should use encryption for personal messages between users.
-- 2.1.5. Storing of usernames and passwords should conform to security standards such as hashing.
+- 2.1.5. Storing of passwords should conform to security standards such as hashing.
 
 ### 2.2. Reliability
 - 2.2.1. The system shall serve to 300 users without breaking.
@@ -147,3 +146,5 @@
  * Guest user's access details are edited.
  * Added a part about approval of learning materials. (1.2.7 edited)
  * Updated registered users part about reviewing essays.
+### 26 September 2019
+ * Proof-read and made minor corrections. 
