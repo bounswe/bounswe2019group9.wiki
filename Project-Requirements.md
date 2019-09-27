@@ -99,7 +99,7 @@
     - 1.2.8.1.1. Basic search only uses keywords for searching.
     - 1.2.8.1.2. Advanced search shall filter the content by difficulty, tag and type.
   * **1.2.9. Tagging**
-    - 1.2.9.1 The system should provide a set of tags with every content which informs the user about the topics that discussed.
+    - 1.2.9.1 The system should provide a set of tags with every content which informs the user about the topics that are discussed.
     - 1.2.9.2 The tags should be able to be suggested to be altered by the users, administrators shall verify the suggested tags.
 
 ## 2. Non-Functional Requirements
