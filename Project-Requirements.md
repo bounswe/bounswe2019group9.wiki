@@ -18,19 +18,19 @@
         * **Exercises:** Materials that require user to answer questions which can be automatically graded.
  * **Proficiency Exam:** A special exam consisting of questions used to evaluate the expertise of a user in a given language if the user wants to start directly from any level higher than `A1`.
  * **Achievement:** A user can get special labels according to accomplishing some tasks with given conditions, such as in 2 minutes.
- * **Progress of Learning:** The statistics about the users' learning history of a given language ie: accomplished exercises, assigments, durations.
+ * **Progress of Learning:** The statistics about the users' learning history of a given language i.e. accomplished exercises, assignments, duration.
  * **Interaction:** Users can interact with each other in either one of the ways below. 
     * **Communication:** A user can send a request to another user to chat privately.
         * **Request:** When a user sends a chat request to another user, chatting only starts after receiver user accepts the request. 
-    * **Review:** The process of a user grading another user's writing assigment, and providing feedbacks to that user related to the assigment.
+    * **Review:** The process of a user grading another user's writing assignment, and providing feedback to that user related to the assignment.
         * **Feedback:** An explanation of how the user can do better or an error found in one's writing assignment. 
-        * **Annotation:** A user can add annotation to the writing assigment he/she is reviewing to give feedback to the reviewee.
+        * **Annotation:** A user can add annotation to the writing assignment he/she is reviewing to give feedback to the reviewed.
  * **Rating:** A user can rate other users he/she interacted based on the related interaction.
  * **Comment:** A user can comment about other users he/she interacted based on the related interaction. 
  * **Level of Expertise:**: The users' level of proficiency shown as either `A1`, `A2`, `B1`, `B2`, `C1` or `C2` in a given language. 
  * **Search System:** A system allowing users to search for contents in a given language. 
     * **Basic Search System:** A search system based on keywords and semantic search. 
-    * **Advanced Search System:** A search system that allows search and filter features by type, category, topic, difficulty and tags. 
+    * **Advanced Search System:** A search system that allows search and filter features by type, difficulty and tags. 
  * **Contribution System:** Users can upload new learning materials and suggest them to be added to the system, or they can suggest new tags to existing material. 
     * **Verification:** Admins can verify suggested tags to existing material to add them to the system. Also, for suggested new user uploaded materials, either a specified amount of users can support the suggestion to approval or an admin user can verify the material by himself/herself.  
  
@@ -52,11 +52,11 @@
       - 1.1.1.1.2.6. Users shall be able to see their learning process such as completed exercises, grade achievements for each language.
       - 1.1.1.1.2.7. Users should be able to upload their suggestion of some learning materials, with suggested tags included.
       - 1.1.1.1.2.8. Users should be able to declare whether they want to review essays or not.
-      - 1.1.1.1.2.9. Users should be able to report inappropriate behaviours and sensitive content.
+      - 1.1.1.1.2.9. Users should be able to report inappropriate behavior and sensitive content.
 
     - **1.1.1.1.3. Administrators**
       - 1.1.1.1.3.1. Administrators shall handle reports and take necessary actions.
-      - 1.1.1.1.3.2. Oversees the acception of suggested tags in any content.
+      - 1.1.1.1.3.2. Oversees the acceptation of suggested tags in any content.
 
   * **1.1.2. Communication**
     - 1.1.2.1. Users shall be able to communicate over a messaging channel.
@@ -89,7 +89,7 @@
   * **1.2.5. Annotation**
     - 1.2.5.1. The system shall allow the annotation of both text and image content.
   * **1.2.6. Rating**
-    - 1.2.6.1. The system shall only support rating and commentation between interacting users.
+    - 1.2.6.1. The system shall only support rating and comments between interacting users.
   * **1.2.7. Contribution**
     - 1.2.7.1. New learning materials should be suggested by the users who upload their suggested materials.
     - 1.2.7.2. Each user shall be able to vote to approve or reject for uploading suggested material.
@@ -134,10 +134,10 @@
 
 ### 26 February 2019
  * Added Glossary
- * Fixed requirements according to feedbacks
+ * Fixed requirements according to feedback
  * Updated requirements to match with the answers from customer meeting
 ### 27 February 2019
- * Added the requirement part 1.1.3 by Irem. Further changes will be made to this section after determining the details.
+ * Added the requirement part 1.1.3. Further changes will be made to this section after determining the details.
 ### 3 March 2019
  * Updated non-functional requirements.
 ### 5 March 2019
