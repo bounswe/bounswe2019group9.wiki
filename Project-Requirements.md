@@ -40,7 +40,7 @@
 ### 1.1. User Requirements
 
   * **1.1.1. Users**
-    - 1.1.1.1. There will be three types of users.
+    - 1.1.1.1. There will be three types of users. Everyone is assumed to know English.
     - **1.1.1.1.1. Guests**
       - 1.1.1.1.1.1. Guest users can access 5 exercises for each type of learning materials(except writing) before being prompted for registering.
     - **1.1.1.1.2. Registered Users**
@@ -53,12 +53,11 @@
       - 1.1.1.1.2.7. Users should be able to upload their suggestion of some learning materials.
       - 1.1.1.1.2.8. Users should be able to declare whether they want to review essays or not.
       - 1.1.1.1.2.9. Users should be able to report inappropriate behavior and sensitive content.
-      - 1.1.1.1.2.10. Users' profile pages should include the review count, rating, achievements.
+      - 1.1.1.1.2.10. Users' profile pages should include the review count, rating, achievements, uploaded contents and comments about them.
 
     - **1.1.1.1.3. Administrators**
       - 1.1.1.1.3.1. Administrators shall handle reports and take necessary actions.
       - 1.1.1.1.3.2. Administrators shall be able to accept or reject a suggested content.
-      - 1.1.1.1.3.3. Administrators shall be able to create new content.
 
   * **1.1.2. Communication**
     - 1.1.2.1. Users shall be able to communicate over a messaging channel.
@@ -84,7 +83,7 @@
     - 1.2.2.1. Listening, reading, grammar and vocabulary categories of assignments or exams will be graded automatically by the system. 
     - 1.2.2.2. A user should be able to pick the person who shall grade the writing assignment.
     - 1.2.2.3. System provides the answers after every question in exercises.
-    - 1.2.2.4. Writing assignments should be uploaded by tags in order system to suggest reviewers.
+    - 1.2.2.4. Writing assignments should be uploaded by tags in order for the system to suggest reviewers.
   * **1.2.3. Languages**
     - 1.2.3.1. The system shall support multiple languages.
   * **1.2.4. Recommendation**
@@ -100,11 +99,15 @@
   * **1.2.8. Searching**
     - 1.2.8.1 The system shall support two types of search for content: basic and advanced.
      - 1.2.8.1.1. Basic search only uses keywords for searching.
-     - 1.2.8.1.2. Advanced search shall filter the content by difficulty, tag and type.
-    - 1.2.8.2 The system shall support user search by name of e-mail.
+     - 1.2.8.1.2. Advanced search shall filter the content by difficulty, tag, type and like count.
+    - 1.2.8.2 The system shall support user search.
+     - 1.2.8.2.1. Users can be searched by their ratings' value and count, preferred tags, username and language expertise.
   * **1.2.9. Tagging**
     - 1.2.9.1 The system should support a set of tags with every writing assignment which informs the user about the topics that are discussed.
     - 1.2.9.2 The system should suggest reviewers for writing assignments considering tags of the assignment and the reviewer. 
+  * **1.2.10. Liking and Reporting**
+    - 1.2.10.1. Users should be able to like any content, this increases the content's rating.
+    - 1.2.10.2. Users should be able to report any content for inappropriate, offensive or other reasons. Admins shall handle the situation from then on.
 
 ## 2. Non-Functional Requirements
 
@@ -147,9 +150,10 @@
  * Guest user's access details are edited.
  * Added a part about approval of learning materials. (1.2.7 edited)
  * Updated registered users part about reviewing essays.
-### 26 September 2019
- * Proof-read and made minor corrections. 
 ### 28 September 2019
  * Removed accessibility
  * Revised tags and reviews.
+ * Every user can suggest content, admins accept or reject them.
  * Minor corrections.
+ * User search added.
+ * Liking and reporting content is added.
