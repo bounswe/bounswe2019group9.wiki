@@ -40,7 +40,7 @@
 ### 1.1. User Requirements
 
   * **1.1.1. Users**
-    - 1.1.1.1. There will be three types of users. Everyone is assumed to know English.
+    - 1.1.1.1. There will be three types of users.
     - **1.1.1.1.1. Guests**
       - 1.1.1.1.1.1. Guest users can access 5 exercises for each type of learning materials(except writing) before being prompted for registering.
     - **1.1.1.1.2. Registered Users**
@@ -101,7 +101,7 @@
      - 1.2.8.1.1. Basic search only uses keywords for searching.
      - 1.2.8.1.2. Advanced search shall filter the content by difficulty, tag, type and like count.
     - 1.2.8.2 The system shall support user search.
-     - 1.2.8.2.1. Users can be searched by their ratings' value and count, preferred tags, username and language expertise.
+     - 1.2.8.2.1. Users can be searched by their name, ratings' value and count, previously reviewed tags and language expertise.
   * **1.2.9. Tagging**
     - 1.2.9.1 The system should support a set of tags with every writing assignment which informs the user about the topics that are discussed.
     - 1.2.9.2 The system should suggest reviewers for writing assignments considering tags of the assignment and the reviewer. 
