@@ -124,7 +124,6 @@
 ### 2.3. Availability
 - 2.3.1. Project shall be available on both Android and Web platforms. 
 - 2.3.2. The application should be deployable on a manually configurable remote server.
-- 2.3.3. The system should perform back up daily.
 
 ### 2.4. Protocols & Standards
 - 2.4.1. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
