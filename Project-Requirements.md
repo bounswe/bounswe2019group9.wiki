@@ -119,15 +119,12 @@
 - 2.3.2. The application should be deployable on a manually configurable remote server.
 - 2.3.3. The system should perform back up daily.
 
-### 2.4. Accessibility
-- 2.4.1. The system should appeal and work for both visually and hearing impaired users. Learning materials provided should be filtered according to their impairments.
+### 2.4. Protocols & Standards
+- 2.4.1. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
 
-### 2.5. Protocols & Standards
-- 2.5.1. The system shall support the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
-
-### 2.6. Performance
-- 2.6.1. The system shall respond to 100 requests per second.
-- 2.6.2. Maximum response time shall be at most 500 ms.
+### 2.5. Performance
+- 2.5.1. The system shall respond to 100 requests per second.
+- 2.5.2. Maximum response time shall be at most 500 ms.
 
 
 # Change Log
@@ -148,3 +145,5 @@
  * Updated registered users part about reviewing essays.
 ### 26 September 2019
  * Proof-read and made minor corrections. 
+### 28 September 2019
+ * Removed accessibility
