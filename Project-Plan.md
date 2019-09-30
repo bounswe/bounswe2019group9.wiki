@@ -6,6 +6,9 @@ We are using Google Docs and Sheets for discussing and collaborating while using
 
 [Project Plan Sheet](https://docs.google.com/document/d/1p8WVxaHPHPFmkkK9OakyAB0THoOaQ8UaZxH7gsyUeCg/edit?usp=sharing) on Google Sheets
 
-You can reach pdf version of our project plan from [here](https://github.com/bounswe/bounswe2019group9/blob/master/deliverables/Project_Plan/project_plan_g9.pdf).
+You can reach pdf version of our project plan from [here](https://github.com/bounswe/bounswe2019group9/blob/master/deliverables/Project_Plan/ProjectPlan.pdf).
+
+If you'd like a printer friendly version (spreadsheet & chart aligned by rows when printed as 6 pages per row x 3 pages per column are combined) get it from [here](https://github.com/bounswe/bounswe2019group9/raw/master/deliverables/Project_Plan/ProjectPlan-PrinterFriendly.pdf)
+
 
 
