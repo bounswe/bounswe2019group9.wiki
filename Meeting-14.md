@@ -21,7 +21,7 @@
   * Backend: Arda Ahmet Gokhan
   * Frontend: Halit Emirhan Egemen
   * Android: İrem Gamze İbrahim
-2. We are decided to use Java for both back-end and mobile. We will use spring framework for back-end and decide what to use for front-end.
+2. We decided to use Java for both back-end and mobile. We will use spring framework for back-end and decide what to use for front-end.
 3. We need to continue to discuss and research about deployment until we have a mutually agreed solution. Will decide a deadline for it.
 4. We decided to use slack more frequently and effectively.
 5. We will have a simple deployed application until the next Tuesday. No functionality but login required, it just needs to be running on both mobile and web.
