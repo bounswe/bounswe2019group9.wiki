@@ -25,7 +25,7 @@
 3. We need to continue to discuss and research about deployment until we have a mutually agreed solution. Will decide a deadline for it.
 4. We decided to use slack more frequently and effectively.
 5. We will have a simple deployed application until the next Tuesday. No functionality but login required, it just needs to be running on both mobile and web.
-6. Back-end team need to develop the API fast since the other teams depends on it.
+6. Back-end team need to develop the API fast since the other teams depend on it.
 7. We need to integrate our new teammate Gökhan.
 8. We need to read documentations and watch tutorials about the tools we use.
 
