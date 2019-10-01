@@ -1,7 +1,7 @@
 ![Halit Özsoy](https://avatars2.githubusercontent.com/u/8008704?s=230&v=4)
 
 ### Halit Özsoy
-Hi, I'm a junior Computer Engineering student at Bogazici University
+Hi, I'm a senior Computer Engineering student at Bogazici University
 
 You can contact me via,
 
