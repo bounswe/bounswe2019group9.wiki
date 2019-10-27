@@ -12,3 +12,4 @@ In front-end team, we treat the `frontend` branch like it is our master branch. 
 
 We used Github's Issues and Pull Requests effectively in our opinion. Our base branch was `/android`, we developed new features in our new branches like `/android-gradeview-enhancement`, and after completed developing a new feature, we opened pull request and our code reviewed by one peer most of the time and then merged. After completion of Milestone 1, we merged our `/android` branch to master.
 
+We usually managed our group work by talking and dividing the work between each other. We talked about which part to be implemented and divide the part. Then we would together or on our own implement the part and send each other code reviews. We are happy about the communication between our own Android team but we need some more communication with other teams and work on it.
