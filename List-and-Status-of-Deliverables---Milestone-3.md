@@ -1,4 +1,4 @@
-## List Of Deliverables
+# List Of Deliverables
 | Team | Deliverables |   
 |  :-: | :--------|
 |Android| - Register Page <br>- Login Page <br>- Language selection page <br>- Proficiency exam page <br>- Exam result page|
@@ -6,8 +6,9 @@
 |Backend| - Register User Endpoint <br>- Login user endpoint <br>- Greeting endpoint <br>- Content endpoints <br>- Grading Endpoints <br>- Backend API documentation and swagger UI|
 
 
-## Status and Evaluation of Deliverables
-### Android
+
+# Status and Evaluation of Deliverables
+## Android
 #### Register Page
 The register page in Android works as expected. It is connected to the backend and the input is checked.
 
@@ -22,7 +23,7 @@ Questions are retrieved from the backend and displayed with no problem. The only
 
 #### Exam Result Page
 Exam results are calculated and updated in the backend. We need to show the result in a more detailed way. Currently, only the A1, A2, etc. level is shown but some level information like intermediate, advanced etc needs to shown as well.
-### Frontend
+## Frontend
 #### Register Page
 The register page in the frontend works as expected. It is connected to the backend and the input is checked.
 
@@ -38,7 +39,7 @@ Questions are retrieved from the backend and displayed with no problem. The only
 #### Exam Result Page
 Exam results are calculated and updated in the backend. We need to show the result in a more detailed way. Currently, only the A1, A2, etc. level is shown but some level information like intermediate, advanced etc needs to shown as well. The result is shown in a pop-up so. 
 
-### Backend
+## Backend
 #### Test/Greeting Endpoint
 This endpoint was for testing if the API connection works and is no longer needed. But it was very helpful and still actively working.
 
