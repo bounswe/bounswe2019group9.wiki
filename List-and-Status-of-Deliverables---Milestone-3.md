@@ -10,13 +10,14 @@
 # Status and Evaluation of Deliverables
 ## Android
 #### Register Page
-The register page in Android works as expected. It is connected to the backend and the input is checked.
+The register page in Android works as expected. Items 1.1.3.1.1. (Users shall give their email address while registering.), 1.1.3.1.2. (Users shall give their names while registering.), 1.1.3.1.3. (Users shall set up a password while registering to the system) of project requirements list have been implemented in this page. It is connected to the backend and the input is checked.
 
 #### Login Page
-The login page in Android works as expected. The only problem is that when mobile data is used instead of wifi, there are some connection issues. The bug about is opened and the Android team will solve this question shortly.
+The login page in Android works as expected.The item 1.1.3.2.1.(Users shall be able to login to the system using their email address and their passwords.) of project requirements list has been implemented in this page.
+ The only problem is that when mobile data is used instead of wifi, there are some connection issues. The bug about is opened and the Android team will solve this question shortly.
 
 #### Language Selection Page
-This page is also working perfectly. Only some UI changes need to be done on the language icons.
+This page is also working perfectly. Only some UI changes need to be done on the language icons. With this page one of the use cases has been realized and item 1.2.3.1. (The system shall support multiple languages.) of requirements has been partly realized; however, for Milestone-1 there is only a test for English Language.
 
 #### Proficiency Exam Page
 Questions are retrieved from the backend and displayed with no problem. The only problem is that this page is not consistent with the frontend version. In Android, the correct answers are not shown and the user only sees the result.
