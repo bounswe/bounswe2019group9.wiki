@@ -12,7 +12,7 @@
   * [Personal Coding Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Coding-Efforts)
   * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
   * [API Documentation](https://github.com/bounswe/bounswe2019group9/blob/master/RestApiGuide.md)
-  * Project Plan
+  * [Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-3-Project-Plan.md)
   * [User Scenarios](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-3-User-Scenarios)
   * [Code Structure and Group Process](https://github.com/bounswe/bounswe2019group9/wiki/Code-Structure-and-Group-Process)
   * [Evalutaion of Tools and Managing the Project](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-tools-and-managing-the-project)
