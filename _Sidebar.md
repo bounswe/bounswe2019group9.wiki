@@ -8,7 +8,7 @@
 
 * ### Milestone Report III
   * Executive Summary
-  * List and Status of Deliverables
+  * [List and Status of Deliverables](https://github.com/bounswe/bounswe2019group9/wiki/List-and-Status-of-Deliverables---Milestone-3)
   * [Personal Coding Efforts](https://github.com/bounswe/bounswe2019group9/wiki/Personal-Coding-Efforts)
   * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
   * [API Documentation](https://github.com/bounswe/bounswe2019group9/blob/master/RestApiGuide.md)
