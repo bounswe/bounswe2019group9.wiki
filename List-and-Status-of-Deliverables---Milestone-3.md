@@ -13,14 +13,14 @@
 The register page in Android works as expected. Items 1.1.3.1.1. (Users shall give their email address while registering.), 1.1.3.1.2. (Users shall give their names while registering.), 1.1.3.1.3. (Users shall set up a password while registering to the system) of project requirements list have been implemented in this page. It is connected to the backend and the input is checked.
 
 #### Login Page
-The login page in Android works as expected.The item 1.1.3.2.1.(Users shall be able to login to the system using their email address and their passwords.) of project requirements list has been implemented in this page.
+The login page in Android works as expected. The item 1.1.3.2.1.(Users shall be able to login to the system using their email address and their passwords.) of project requirements list has been implemented in this page.
  The only problem is that when mobile data is used instead of wifi, there are some connection issues. The bug about is opened and the Android team will solve this question shortly.
 
 #### Language Selection Page
 This page is also working perfectly. Only some UI changes need to be done on the language icons. With this page one of the use cases has been realized and item 1.2.3.1. (The system shall support multiple languages.) of requirements has been partly realized; however, for Milestone-1 there is only a test for English Language.
 
 #### Proficiency Exam Page
-Questions are retrieved from the backend and displayed with no problem. The only problem is that this page is not consistent with the frontend version. In Android, the correct answers are not shown and the user only sees the result.
+Questions are retrieved from the backend and displayed with no problem. The only problem is that this page is not consistent with the frontend version and also requirement 1.1.1.1.2.3. (After every question, the users shall be able to see the correct answer). In Android, the correct answers are not shown and the user only sees the result. Android team will change it and make it consistent with frontend version.
 
 #### Exam Result Page
 Exam results are calculated and updated in the backend. We need to show the result in a more detailed way. Currently, only the A1, A2, etc. level is shown but some level information like intermediate, advanced etc needs to shown as well.
