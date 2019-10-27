@@ -8,4 +8,7 @@ We have the `master` branch and our beloved `frontend` and `android` branches fo
 
 In front-end team, we treat the `frontend` branch like it is our master branch. We have a [deployment](https://next.bounswe2019group9.tk/) for it, so we can see our subteam's status at all times. We use feature and issue branches and create a `pull request` from another member, so every code is checked and reviewed. Our process is working well so far.
 
+### Android
+
+We used Github's Issues and Pull Requests effectively in our opinion. Our base branch was `/android`, we developed new features in our new branches like `/android-gradeview-enhancement`, and after completed developing a new feature, we opened pull request and our code reviewed by one peer most of the time and then merged. After completion of Milestone 1, we merged our `/android` branch to master.
 
