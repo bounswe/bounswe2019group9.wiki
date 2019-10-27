@@ -16,6 +16,7 @@
   * [User Scenarios](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-3-User-Scenarios)
   * [Code Structure and Group Process](https://github.com/bounswe/bounswe2019group9/wiki/Code-Structure-and-Group-Process)
   * [Evalutaion of Tools and Managing the Project](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-tools-and-managing-the-project)
+  * [Report](https://github.com/bounswe/bounswe2019group9/blob/master/deliverables/Milestone%201%20report.pdf)
 
 
 * ### [Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Project-Plan)
