@@ -31,65 +31,20 @@ He finishes the test and receives his language level.
 ***
 
 ## 2. Francisco Tárrega
-* User : [Francisco Tárrega](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#3-francisco-t%C3%A1rrega)
+* Short Bio:
+
+Francisco is a guitar player from Mexico who occasionally performs in local bars in Guadalajara.
+He had a decent English education thanks to his private high school. But due to education system, he knows grammar very well, but he cannot speak with a person in daily life. He wants to improve his listening skills and daily conversation, also due to his nationality, he is a native Spanish speaker. While surfing on the Internet, he finds Kereviz and decided to try it.
+
+
 * Platform: Android
-* User Type: Registered
+* User Type: Not Registered
 * Language of Interest: English
-* The requirements that each step in the scenario ensures can be found listed in [acceptance criterias](https://github.com/bounswe/bounswe2019group9/wiki/User-Personas#acceptance-criteria)
-### Scenario 3.1 Login from mobile phone
-#### Steps and Mock-ups
-1. Francisco opens his mobile phone and logins to the system using her mail address and password.
 
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/1-login.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/1-login.png)
-***
+### Scenario 
+1. Francisco downloads the app from Play Store,then registers to the app using his mail address and password.
 
-2. After successfully logging in, the home page opens. He clicks the English in her languages section.
+2. After successfully registering, the language selection display is shown. Francisco chooses `English`
 
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/2-homepage.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/2-homepage.png)
-***
-### Scenario 3.2 Speaking practice and feedback
-#### Steps and Mock-ups
-3. After a look at the exercise meterials such as vocabulary, writing, reading etc. he decides that he wants to make some speaking practice with a native.
-
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/3-categories.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/3-categories.png)
-***
-4. He looks up for a native English speaker(also an expert in English) and starts a conversation with someone who is native in English.
-
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/4-people.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/4-people.png)
-***
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/5.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/5.png)
-***
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/6.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/6.png)
-***
-5. After 30 minutes, Francisco and the expert finishes the conversation. An evaluation panel opens up in front of both of them. They give each other feedback and evaluate themselves. Francisco likes the talk and give the expert 3 stars.
-
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/7.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/7.png)
-***
-### Scenario 3.3 Grading essays
-#### Steps and Mock-ups
-6. In his Spanish page, he sees a writing exercise of a Spanish learner waiting to be reviewed.
-
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/8.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/8.png)
-***
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/9.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/9.png)
-***
-7. He reads the essay, corrects the mistakes, give feedback and a grade. After that, he uploads the corrected and graded essay for the learner.
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/10.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/10.png)
-***
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/11.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/11.png)
-***
-8. He thinks he is done for today, he clicks exit and closes the application.
-
-[![log in](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/12.png)](https://github.com/bounswe/bounswe2019group9/raw/documentation/assets/mockups/mockup-3/12.png)
-***
-
-***
+3. A proficiency exam is started, Francisco tries to guess the answers and continues. 
+He finishes the test and receives his language level.
