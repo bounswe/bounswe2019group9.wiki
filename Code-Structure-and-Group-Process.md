@@ -1,4 +1,3 @@
-```Code will be inspected online and will not be in the delivered report. However, the code structure and group process should be documented, for example if each feature is a branch and what are the branches, how are pull requests used, etc.```
 
 
 We have the `master` branch and our beloved `frontend` and `android` branches for holding the best code from each user-faced subteam. There are also feature branches and issue branches.
