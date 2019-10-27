@@ -1,0 +1,5 @@
+We are designing a product, which will be used to teach, learn and make exercises on languages. Mainly, it is a language learning platform. Our project mainly consists of two parts: designing the project on an abstract level and implementation. We are using a waterfall development model during the process. So far we have designed the basics of our project according to the need and requirements of the user and now developing it, writing code. 
+
+We are using Java Spring Framework for our backend development, React for frontend and also Java for Android. We are divided into three sub-groups for each of these development lines and merging our deployments with each other in our main application. We scheduled a three months development process from now. (this milestone) 
+
+We are all bunch of friends taking that course and developing the project simutaneously. So far we have achieved most of our deadlines and goals. We hope keep it up and stay tuned for new things tham come in the way. 
