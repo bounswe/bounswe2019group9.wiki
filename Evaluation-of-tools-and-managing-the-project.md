@@ -10,5 +10,3 @@ Our tooling on front-end does not fail to satisfy at the moment, we are lucky to
 
 ### Android 
 On Android part, we used Java language which is familiar to all of us from previous years. We used Android Studio as IDE which is powered by `IntelliJ`, so IDE is also familiar to us. We tested our app both on our mobile devices and Android Studio's Emulator. We used `Volley` package for handling requests with backend side. Also we used `Postman` and `Swagger UI` for testing API's availability.
-
-We used Github's Issues and Pull Requests effectively in our opinion. Our base branch was `/android`, we developed new features in our new branches like `/android-gradeview-enhancement`, and after completed developing a new feature, we opened pull request and our code reviewed by one peer most of the time and then merged. After completion of Milestone 1, we merged our `/android` branch to master.
