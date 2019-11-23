@@ -42,32 +42,36 @@
   * **1.1.1. Users**
     - 1.1.1.1. There will be three types of users.
     - **1.1.1.1.1. Guests**
-      - 1.1.1.1.1.1. Guest users can access 5 exercises for each type of learning materials(except writing) before being prompted for registering.
+      - 1.1.1.1.1.1. Guest users can only access 5 exercises for each type of learning materials(except writing) before being prompted for registering.
     - **1.1.1.1.2. Registered Users**
-      - 1.1.1.1.2.1. These users should access to materials anytime and anywhere.
-      - 1.1.1.1.2.2. The users who want to start from higher level, shall take a proficiency exam. Users shall be able to see their exam results and see the content of corresponding level of their scores.
+      - 1.1.1.1.2.1. Registered users should access to materials anytime and anywhere.
+      - 1.1.1.1.2.2. **Proficiency exam**
+        - 1.1.1.1.2.2.1. The users who want to start from higher level, shall take a proficiency exam.
+        - 1.1.1.1.2.2.2. Users shall be able to see their exam results and see the content of corresponding level of their scores.
       - 1.1.1.1.2.3. After every question, the users shall be able to see the correct answer.
-      - 1.1.1.1.2.4. Users shall be able to send their essays to other users for grading. Grading includes feedback as well as grade.
-      - 1.1.1.1.2.5. If two users interact, they shall be able to rate and comment on each other.
+      - 1.1.1.1.2.4. Users shall be able to send their essays to other users for grading which includes feedback as well as the grade.
+      - 1.1.1.1.2.5. If one user has graded other's assignment, or they have conversed via messaging, they shall be able to rate or comment on each other.
       - 1.1.1.1.2.6. Users shall be able to see their learning process such as completed exercises, grade achievements for each language.
-      - 1.1.1.1.2.7. Users should be able to upload their suggestion of some learning materials.
-      - 1.1.1.1.2.8. Users should be able to declare whether they want to review essays or not.
-      - 1.1.1.1.2.9. Users should be able to report inappropriate behavior and sensitive content.
+      - 1.1.1.1.2.7. Users shall be able to upload their suggestion of some learning materials.
+      - 1.1.1.1.2.8. Users shall be able to declare whether they want to review essays or not.
+      - 1.1.1.1.2.9. Users shall be able to report inappropriate behavior and sensitive content.
       - 1.1.1.1.2.10. Users' profile pages should include the review count, rating, achievements, uploaded contents and comments about them.
 
     - **1.1.1.1.3. Administrators**
-      - 1.1.1.1.3.1. Administrators shall handle reports and take necessary actions.
+      - 1.1.1.1.3.1. Administrators shall handle reports and be able to suspend or ban user accounts.
       - 1.1.1.1.3.2. Administrators shall be able to accept or reject a suggested content.
 
   * **1.1.2. Communication**
     - 1.1.2.1. Users shall be able to communicate over a messaging channel.
-      - 1.1.2.1.1. Two users can use the messaging service if and only if one sends a request for communication and the other one accepts. Users shall be able to see their message requests and accept or reject them.
+      - 1.1.2.1.1. Two users can use the messaging service if and only if one sends a request for communication and the other one accepts.
+      - 1.1.2.1.2. Users shall be able to see their message requests and accept or reject them.
 
   * **1.1.3. Login and Sign-up**
     - 1.1.3.1. Unregistered users shall be able to register after giving the necessary information.
-      - 1.1.3.1.1. Users shall give their email address while registering.
-      - 1.1.3.1.2. Users shall give their names while registering.
+      - 1.1.3.1.1. Users shall provide their email address while registering.
+      - 1.1.3.1.2. Users shall provide their names while registering.
       - 1.1.3.1.3. Users shall set up a password while registering to the system.
+      - 1.1.3.1.4. Users shall provide their native languages whlie registering.
     - 1.1.3.2. Registered users shall be able to login to the system.
       - 1.1.3.2.1. Users shall be able to login to the system using their email address and their passwords.
       - 1.1.3.2.2. The users that had forgotten their passwords shall be able to set up a new password with a verification e-mail.
@@ -78,9 +82,9 @@
     - 1.2.1.1. There should be learning materials in different languages.
     - 1.2.1.2. The learning materials should be mapped into 5 different categories: listening, reading, grammar, vocabulary and writing.
     - 1.2.1.3. The materials uploaded by users exist in the system after verification.
-    - 1.2.1.4. The materials can have one or more resources with them such as images, sounds etc.
+    - 1.2.1.4. The materials can have one or more images or sounds.
   * **1.2.2. Assignments and Exams**
-    - 1.2.2.1. Listening, reading, grammar and vocabulary categories of assignments or exams will be graded automatically by the system. 
+    - 1.2.2.1. Listening, reading, grammar and vocabulary categories of assignments or exams will be graded automatically by the system.
     - 1.2.2.2. A user should be able to pick the person who shall grade the writing assignment.
     - 1.2.2.3. System provides the answers after every question in exercises.
     - 1.2.2.4. Writing assignments should be uploaded by tags in order for the system to suggest reviewers.
@@ -88,26 +92,23 @@
     - 1.2.3.1. The system shall support multiple languages.
   * **1.2.4. Recommendation**
     - 1.2.4.1. For grading writing assignments, the system shall recommend a selection of users.
-      - 1.2.4.1.1. When tags of the writing assignment and the tags that the reviewer user previously reviewed are similar, the system recommends that user for grading.
+      - 1.2.4.1.1. the system shall provide a recommendation mechanism that recommends a set of users as potential evaluators of the writing exercises.
   * **1.2.5. Annotation**
-    - 1.2.5.1. The system shall allow the annotation content.
+    - 1.2.5.1. The system shall provide an annotation mechanism for enabling users to annotate text and images.
   * **1.2.6. Rating**
     - 1.2.6.1. The system shall support rating and comments only between interacting users.
   * **1.2.7. Contribution**
     - 1.2.7.1. New learning materials should be suggested by the users who upload their suggested materials.
-    - 1.2.7.2. Acceptance of the suggested material is up to the administrator.
+    - 1.2.7.2. The admin users shall be able to accept or reject the uploaded learning materials by the users.
   * **1.2.8. Searching**
-    - 1.2.8.1 The system shall support two types of search for content: basic and advanced.
-     - 1.2.8.1.1. Basic search only uses keywords for searching.
-     - 1.2.8.1.2. Advanced search shall filter the content by difficulty, tag, type and like count.
-    - 1.2.8.2 The system shall support user search.
-     - 1.2.8.2.1. Users can be searched by their name, ratings' value and count, previously reviewed tags and language expertise.
+    - 1.2.8.1. The system shall provide a basic search mechanism based on the keywords entered by the users.
+    - 1.2.8.2. The system shall provide an advanced search mechanism to filter the content by difficulty, tag, type and like count.
+    - 1.2.8.3. The system shall provide an user search mechanism by their name, ratings' value and count, previously reviewed tags and language expertise.
   * **1.2.9. Tagging**
-    - 1.2.9.1 The system should support a set of tags with every writing assignment which informs the user about the topics that are discussed.
-    - 1.2.9.2 The system should suggest reviewers for writing assignments considering tags of the assignment and the reviewer. 
+    - 1.2.9.1 The system should support a set of tags with every writing assignment.
+    - 1.2.9.2 The system should suggest reviewers for writing assignments considering tags of the assignment and the reviewer.
   * **1.2.10. Liking and Reporting**
-    - 1.2.10.1. Users should be able to like any content, this increases the content's rating.
-    - 1.2.10.2. Users should be able to report any content for inappropriate, offensive or other reasons. Admins shall handle the situation from then on.
+    - 1.2.10.1. Users should be able to report any content for inappropriate, offensive or other reasons.
 
 ## 2. Non-Functional Requirements
 
