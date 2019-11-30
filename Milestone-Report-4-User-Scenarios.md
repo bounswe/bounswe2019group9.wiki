@@ -21,12 +21,7 @@ through Kereviz. Thus, Mahmut decided to try it out.
 * Language of Interest: English
 
 ### Scenario
-1. Mahmut opens her laptop and registers to the system using her mail address and password.
-
-2. After successfully registering, the language selection display is shown. Mahmut chooses `English`
-
-3. A proficiency exam is started, Mahmut tries to guess the answers and continues. 
-He finishes the test and receives his language level.
+1. ????
 
 ***
 
@@ -38,13 +33,20 @@ He had a decent English education thanks to his private high school. But due to 
 
 
 * Platform: Android
-* User Type: Not Registered
+* User Type: Registered
 * Language of Interest: English
 
-### Scenario 
-1. Francisco downloads the app from Play Store,then registers to the app using his mail address and password.
+### Scenario
+1. Francisco wants to solve exercises, so he moves to exercise pages and solves vocabulary exercises.
 
-2. After successfully registering, the language selection display is shown. Francisco chooses `English`
+2. After solving exercises, he returns to his profile page and sees his progress in profile page.
 
-3. A proficiency exam is started, Francisco tries to guess the answers and continues. 
-He finishes the test and receives his language level.
+3. He is interested in cinema, so he wants to search exercises which are related to cinema.
+
+4. Clicks search button and using content search, he reaches exercises which is related to cinema.
+
+5. He wants to say hi to his friend Alex, so he clicks chats page to send message to his friend.
+
+6. After talking with Alex, he wants to search his friend from college, Mary Jane, so he searches her name and finds her profile.
+
+7. After reaching her profile, he sends a message request to her to start a conversation.
