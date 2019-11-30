@@ -6,6 +6,18 @@
 
 ## :page_with_curl: Assignments
 
+* ### Milestone Report IV
+  * [Executive Summary]()
+  * [List and Status of Deliverables]()
+  * [Personal Coding Efforts]()
+  * [Project Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
+  * [API Documentation](https://github.com/bounswe/bounswe2019group9/blob/master/RestApiGuide.md)
+  * [Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-3-Project-Plan.md)
+  * [User Scenarios](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-3-User-Scenarios)
+  * [Code Structure and Group Process]()
+  * [Evalutaion of Tools and Managing the Project]()
+  * [Report]()
+
 * ### Milestone Report III
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary-III)
   * [List and Status of Deliverables](https://github.com/bounswe/bounswe2019group9/wiki/List-and-Status-of-Deliverables---Milestone-3)
