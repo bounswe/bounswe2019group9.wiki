@@ -40,8 +40,34 @@ Questions are retrieved from the backend and displayed with no problem. Unlike t
 Users can improve their progress in a language as solving exercises. 
 
 ## Frontend
-#### ??
 
+#### Previous Pages
+We have implemented register, login, forgot password, language selection, proficiency exam in the previous milestone.
+Until now, we've made several updates. 
+* We've added antd form validation in register, login, forgot password, proficiency exam pages and updated their design to ant design.
+* In proficiency exam, we've made it so that correct answers aren't displayed after each question finishing the exam and selected answers are displayed at each question.
+* We've fixed bugs related to sending and getting latest grade in a language.
+
+#### Profile Page (self or other's)
+User can view other user's profile page when they click the user's name on the user search result. 
+User can view self profile page when they click profile button from topbar. 
+In profile page; languages, progress on these languages, their levels in languages are shown as stated in the requirement item 1.1.1.1.2.6. and 1.1.1.1.2.10. 
+Users also can request to chat with a user on another user's profile page. 
+
+#### Sending Message Request to Other Users
+We have implemented the feature where user's can send a message request to each other as stated in the requirement 1.1.2.1.1. Users can see in other user's profile page if their request is approved or not, and send a request if they haven't already. 
+The only unimplemented part of this requirement is to see the list of the message request that has sent to the user and approving/rejecting them as told in requirement 1.1.2.1.2. 
+We will implement that part in the profile page of the user.
+
+#### User Search Page
+Users can reach the user search page by going to users page through topbar and find out results by filling search form values. By writing another user's name on the search part, users would be able to list all the users with that name. Users can click on the result and go to that user's profile page. This implementation is the part of requirement item 1.2.8.3.
+
+#### Content Search Page(Semantic Search)
+Users can reach the content search page by going to exercise search page through sidebar. In the content search page, by filling search form values the user can do a semantic search with the tags of the exercises. For example, users can search for a tag that they wanted. In the result, user would see the exercises that have that tag or a tag that is related to the tag that the user was searching for. Currently, users can only do a semantic search with the tag of the given exercise. This feature is written to implement the requirements 1.2.8.2. and 1.2.8.1.
+
+#### Solving exercise page 
+Questions are retrieved from the backend and displayed with no problem. Unlike the proficiency exam page, the correct answers are shown after each question by making the correct answer green, selected answer highlighted and wrong answers red. Thus, the item 1.1.1.1.2.3. (After every question, the users shall be able to see the correct answer) of project requirements list has been fulfilled.
+Users can solve exercises with audio/image in listening/reading/grammar/vocabulary exercises.
 
 ## Backend
 #### All of our endpoint are available for testing on [Swagger](https://api.bounswe2019group9.tk/swagger-ui.html). **If you can not see the page, please change your DNS configuration, we have trouble with some internet suppliers.** We have an API Documentation given below, which is a really good guide to use our API.
