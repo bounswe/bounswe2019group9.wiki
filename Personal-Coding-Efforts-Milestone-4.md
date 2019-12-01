@@ -8,3 +8,4 @@
 | Arda | Worked on Backend.<br>- Implemented the endpoints and services for chat invitation functionality.|
 | Halit | Worked on web application. <br>- Moved frontend structure and current pages to ant.design removing reactstrap & bootstrap. <br>- Remade language pages layout with a better structure, created navbar & sidebar. <br>- Created Reading, Writing, Vocabulary, Listening Exercises Pages <br>- Created Exercise search page <br>- Added logo and made color customizations. <br>- Bug fixes in frontend. |
 | Emirhan | Worked on web application.<br>- Learned the new structure Halit created, fixed bugs <br>- Added some exercises to frontend. <br>- Learned React Redux |
+| Egemen | Worked on web application.<br>- Created and beautified profile component. Used in profile page and user search.<br>- Created user search <br>- Created a multi-state invite button, proud of it. |
