@@ -3,7 +3,7 @@
 |  :-: | :--------|
 |Android| - Register Page <br>- Login Page <br>- Language selection page <br>- Proficiency exam page <br>- Exam result page  <br>- Profil page  <br>- Viewing someone else's profile <br>- Sending message request to other users <br>- Chats list page  <br>- Messaging page <br>- User search <br>- Content search (semantic search)<br>- Exercise  types list page <br>- Solving exercise page |
 |Frontend| - ** <br>|
-|Backend| - ** <br>|
+|Backend| - Register Endpoint <br>- Login Endpoint <br>- Language endpoint <br>- Proficiency exam endpoint <br>- Grade endpoint  <br>- Profil Info endpoint  <br>- Sending message request endpoint <br>- Chats list endpoint  <br>- Messaging endpoints <br>- User search endpoint <br>- Content search (semantic search) endpoint <br>- Solving exercise endpoint <br>- Tagging endpoint <br>- Conversation endpoint |
 
 
 
@@ -44,8 +44,7 @@ Users can improve their progress in a language as solving exercises.
 
 
 ## Backend
-#### **
-
+#### All of our endpoint are available for testing on [Swagger](https://api.bounswe2019group9.tk/swagger-ui.html). **If you can not see the page, please change your DNS configuration, we have trouble with some internet suppliers.** We have an API Documentation given below, which is a really good guide to use our API.
 
 #### API Documentation
-Our API documentatşon can be found in our master branch under [Rest API Documentation](https://github.com/bounswe/bounswe2019group9/blob/master/RestApiGuide.md) section and the documentation is updated regularly to contain the latest changes. There are examples of successful and unsuccessfull requests.
+Our API documentation can be found in our master branch under [Rest API Documentation](https://github.com/bounswe/bounswe2019group9/blob/master/RestApiGuide.md) section and the documentation is updated regularly to contain the latest changes. There are examples of successful and unsuccessfull requests.
