@@ -29,7 +29,7 @@ The exercise type list in Android works as expected. The item 1.2.1.2. ( The lea
 
 #### Solving exercise page
 Users can see their languages, levels, and progresses before the start exercise. The item 1.1.1.1.2.6. (Users shall be able to see their learning process such as completed exercises, grade achievements for each language.) of project requirements list has also been implemented in this page. 
-Questions are retrieved from the backend and displayed with no problem. Unlike the proficiency exam progress, the correct answers are shown after each question by making the correct answer dark green, selected answer yellow and wrong answers red. Thus, the item 1.1.1.1.2.3. (After every question, the users shall be able to see the correct answer) of project requirements list has been fulfilled.
+Questions are retrieved from the backend and displayed with no problem. Unlike the proficiency exam page, the correct answers are shown after each question by making the correct answer dark green, selected answer yellow and wrong answers red. Thus, the item 1.1.1.1.2.3. (After every question, the users shall be able to see the correct answer) of project requirements list has been fulfilled.
 Users can improve their progress in a language as solving exercises. 
 
 ## Frontend
