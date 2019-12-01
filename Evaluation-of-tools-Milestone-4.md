@@ -1,5 +1,7 @@
 ### Backend
+On backend side we used `Spring Framework` with Java. Throughout the development we used free student version of `IntelliJ`. It has many different tools to provide us a fast development environment. We are glad for this choice. We used `Postman` and `Swagger UI` to test out API. Both of them are easy to use.
 
+For deployment we are using `AWS EC2`. We created our CI/CD pipeline with `Travis`. Our database lives in a database instance on `AWS RDS`. We created an instance of `Postgresql` database and currently using it. All services of Amazon have a good documentation and performance.
 
 ### Frontend
 
