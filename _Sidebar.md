@@ -14,7 +14,7 @@
   * [API Documentation](https://github.com/bounswe/bounswe2019group9/blob/master/RestApiGuide.md)
   * [Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-3-Project-Plan.md)
   * [User Scenarios](https://github.com/bounswe/bounswe2019group9/wiki/Milestone-Report-4-User-Scenarios)
-  * [Code Structure and Group Process]()
+  * [Code Structure and Group Process](https://github.com/bounswe/bounswe2019group9/wiki/Code-Structure-and-Group-Process-Milestone-4)
   * [Evaluation of Tools and Managing the Project](https://github.com/bounswe/bounswe2019group9/wiki/Evaluation-of-tools-Milestone-4)
   * [Report]()
 
