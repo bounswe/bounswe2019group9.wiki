@@ -14,6 +14,10 @@ Our clients are people who like to learn languages, teach languages and interact
 * Self progress management
 * On-site learning plans
 
+### Our Team
+
+We are 10 senior students in the department of Computer Engineering in Bogazici University. We are very eager to learn cutting-edge technologies and solutuions to clients' problems when we are developing our product. We think that developing a global language learning platform for everyone and connecting people under this purpose is valuable and act according to that.
+
 
 
 
