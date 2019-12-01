@@ -25,7 +25,7 @@
 #### Content Search Page(Semantic Search)
 
 #### Exercise  types list page 
-The exercise type list in Android works as expected. The item 1.2.1.2. ( The learning materials should be mapped into 5 different categories: listening, reading, grammar, vocabulary and writing.) of project requirements list has been implemented in this page. We have found related icons for these category and added to this page. Users can click on them and go to related exercises like our use case diagram.
+The exercise type list in Android works as expected. The item 1.2.1.2. ( The learning materials should be mapped into 5 different categories: listening, reading, grammar, vocabulary and writing.) of project requirements list has been implemented in this page. We have found related icons for these categories and added to this page. Users can click on them and go to related exercises like our use case diagram.
 
 #### Solving exercise page
 Users can see their languages, levels, and progresses before the start exercise. The item 1.1.1.1.2.6. (Users shall be able to see their learning process such as completed exercises, grade achievements for each language.) of project requirements list has also been implemented in this page. 
