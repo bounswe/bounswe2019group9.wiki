@@ -14,14 +14,21 @@ Recently, with the increasing number of tourists coming to the doner shop,
 Mahmut's boss decided that all waiters must know English at some level. 
 If Mahmut won't be able to improve his skills in English within 2 months, 
 he will be fired. 
-During a casual chat between waiters, a friend suggested Mahmut to learn English
+During a casual chat between waiters, a friend, Doğan Çavdarcı, suggested Mahmut to learn English
 through Kereviz. Thus, Mahmut decided to try it out.
 * Platform: Web
-* User Type: Not Registered
+* User Type: Registered
 * Language of Interest: English
 
 ### Scenario
-1. ????
+1. Mahmut wants to solve exercises, so he moves to listening exercises page and starts solving listening exercises.
+2. After solving listening exercises, he moves to reading exercises page and starts solving reading exercises.
+3. After solving reading exercises, he moves to reading exercises page and starts solving grammar exercises.
+4. After solving grammar exercises, he moves to reading exercises page and starts solving vocabulary exercises.
+5. After solving vocabulary exercises, he moves to search exercises page.
+6. He searches sports, since he is interested in sports and checks out the listed exercises.
+7. Then, he goes to users page and searches for his friend, Doğan Çavdarcı.
+8. He goes to his friend's profile and sends a chat request.
 
 ***
 
