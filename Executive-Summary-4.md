@@ -1,7 +1,7 @@
-# Our Mission
+### Our Mission
 Kereviz offers superior on-site language learning meterials, providing the intercultural and communicative environment for the customers who love to interact with each other whilst learning and exercising with our unique learning meterials. Our team will ensure that every one of our customers will get the necessary information on the languages that they like to learn and support with any problemd on the site.
 
-# Our Services
+### Our Services
 Our clients are people who like to learn languages, teach languages and interact and communicate with each other while doing that. For our clients, we have language learning opportunuties including:
 
 * Self assesment exams
