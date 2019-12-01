@@ -9,20 +9,27 @@
 
 # Status and Evaluation of Deliverables
 ## Android
- We have implemented register, login, language selection, proficiency exam, exam result page in previous milestone and made an evaluation for these pages. 
+ We have implemented register, login, language selection, proficiency exam, exam result page in the previous milestone and made an evaluation for these pages. 
 #### Profil Page
+User can view their profile page when they clicked the profile icon on the bottom navigation bar and when they login to the app. In the user's own profile page, users can see their languages, progress on these languages, their levels in languages and the ratings(unimplemented now) as stated in the requirement item 1.1.1.1.2.6. and 1.1.1.1.2.10. In future, we are planning to add a button so that user's can see their message requests. Users also can take proficiency exam from their profile page. 
 
 #### Viewing Someone Else's Profile
+User can view other user's profile page when they clicked the user's name on the user search result. In other user's profile page, users can see their languages, progress on these languages, their levels in languages and the ratings(unimplemented now) as stated in the requirement item 1.1.1.1.2.6. and 1.1.1.1.2.10. In future, we are planning to add a button so that user's can see their message requests. Users also can take proficiency exam from their profile page. 
 
 #### Sending Message Request to Other Users
+We have implemented the feature where user's can send a message request to each other as stated in the requirement 1.1.2.1.1. Users can see in other user's profile page if their request is approved or not, and send a request if they haven't already. The only unimplemented part of this requirement is to see the list of the message request that has sent to the user and approving/rejecting them as told in requirement 1.1.2.1.2. We will implement that part in the profile page of the user.
 
 #### Chats List Page
+Users can see the list of users that they are having a chat within the chat list page. The chat list page is available when the user clicks on the message icon on the bottom navigation bar. This is not a feature that is stated in the requirements but is an essential part of the implementation of the requirement 1.1.2.1.
 
 #### Messaging Page
+In the messaging page, users can send each other messages and see their previous messages. This page is also a part of the implementation of the requirement 1.1.2.1. Currently, if a user sends a message through the messaging page directly, the user can see their own message popping up in the messaging page directly. However, the user would need to open the messaging page again to see the message that they received as the messaging doesn't work instantaneously. And it wasn't given as a requirement.
 
 #### User Search Page
+Users can reach the user search page by clicking the search icon on the navigation bar. By writing another user's name on the search part, users would be able to list all the users with that name. Users can click on the result and go to that user's profile page. This implementation is the part of requirement item 1.2.8.3. But we don't have other functionalities except for the user search by the user name.
 
 #### Content Search Page(Semantic Search)
+When the user clicks on the search icon in the bottom navigation bar, the user will be able to go to the content search page. In the content search page, the user can do a semantic search with the tags of the exercises. For example, users can search for a tag that they wanted. In the result, user would see the exercises that have that tag or a tag that is related to the tag that the user was searching for. Currently, users can only do a semantic search with the tag of the given exercise. This feature is written to implement the requirements 1.2.8.2. and 1.2.8.1.
 
 #### Exercise  types list page 
 The exercise type list in Android works as expected. The item 1.2.1.2. ( The learning materials should be mapped into 5 different categories: listening, reading, grammar, vocabulary and writing.) of project requirements list has been implemented in this page. We have found related icons for these categories and added to this page. Users can click on them and go to related exercises as in our use case diagram.
