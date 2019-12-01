@@ -9,7 +9,26 @@
 
 # Status and Evaluation of Deliverables
 ## Android
-#### ??
+ We have implemented register, login, language selection, proficiency exam, exam result page in previous milestone and made an evaluation for these pages. 
+#### Profil Page
+
+#### Viewing Someone Else's Profile
+
+#### Sending Message Request to Other Users
+
+#### Chats List Page
+
+#### Messaging Page
+
+#### User Search Page
+
+#### Content Search Page(Semantic Search)
+
+#### Exercise  types list page 
+
+#### Solving exercise page
+
+
 ## Frontend
 #### ??
 
