@@ -14,3 +14,4 @@ We usually managed our group work by talking and dividing the work between each 
 
 ### Back-End
 
+As the Back-End team, we use Github's issue system and we create a new branch for each issue with the issue id since we want it to be unique.  After the development and testing is done, we did pull request, did code review on Github, then merged the branch into the master.
