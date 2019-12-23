@@ -2,7 +2,7 @@
 | Team | Deliverables |   
 |  :-: | :--------|
 |Android| - Register Page <br>- Login Page <br>- Language selection page <br>- Proficiency exam page <br>- Exam result page  <br>- Profil page  <br>- Viewing someone else's profile <br>- Sending message request to other users <br>- Chats list page  <br>- Messaging page <br>- User search <br>- Content search (semantic search)<br>- Exercise  types list page <br>- Solving exercise page |
-|Frontend| - Register Page <br> - Login Page <br>- Forgot Password Page <br>- Language selection page <br>- Proficiency exam page <br> - Profile page (self or other user) <br> - Language Page (statistics & summary) <br> - Exercise Pages (Reading/Listening/Grammar/Vocabulary) <br> - Exercise search (semantic) <br> - User Search <br> |
+|Frontend| - Register Page <br> - Login Page <br>- Forgot Password Page <br>- Language selection page <br>- Proficiency exam page <br> - Profile page (self or other user) <br> - Language Page (statistics & summary) <br> - Exercise Pages (Reading/Listening/Grammar/Vocabulary/Writing) <br> - Exercise search (semantic) <br> - User Search <br> - Exercise suggestion page <br> |
 |Backend| - Register Endpoint <br>- Login Endpoint <br>- Language endpoint <br>- Proficiency exam endpoint <br>- Grade endpoint  <br>- Profil Info endpoint  <br>- Sending message request endpoint <br>- Chats list endpoint  <br>- Messaging endpoints <br>- User search endpoint <br>- Content search (semantic search) endpoint <br>- Solving exercise endpoint <br>- Tagging endpoint <br>- Conversation endpoint |
 
 
