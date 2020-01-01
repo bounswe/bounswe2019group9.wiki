@@ -6,6 +6,21 @@
 
 ## :page_with_curl: Assignments
 
+* ### Final Report
+  * [Assessment](https://github.com/bounswe/bounswe2019group9/wiki/Assessment)
+  * [List and Status of Deliverables](https://github.com/bounswe/bounswe2019group9/wiki/Final-Deliverables)
+  * [Coding Work of Individuals](https://github.com/bounswe/bounswe2019group9/wiki/Final-Coding-Work-Done-By-Individuals)
+  * [Annotation implementation & W3C standard compliance](https://github.com/bounswe/bounswe2019group9/wiki/Annotation-implementation-&-W3C-standard-compliance)
+  * [API Documentation](https://github.com/bounswe/bounswe2019group9/wiki/API-Documentation-Final)
+  * [Requirements](https://github.com/bounswe/bounswe2019group9/wiki/Project-Requirements)
+  * [Design Documents](https://github.com/bounswe/bounswe2019group9/wiki/Design-Documents)
+  * [User Manual](https://github.com/bounswe/bounswe2019group9/wiki/User-Manual)
+  * [System Manual](https://github.com/bounswe/bounswe2019group9/wiki/System-Manual)
+  * [Simplified Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Project-Plan-Simplified)
+  * [Database Dump](https://github.com/bounswe/bounswe2019group9/wiki/Database-Dump)
+  * [Restore Script--TODO--just add link to codebase]()
+  * [Report PDF]()
+
 * ### Milestone Report IV
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary-4)
   * [List and Status of Deliverables](https://github.com/bounswe/bounswe2019group9/wiki/List-and-Status-of-Deliverables---Milestone-4)
