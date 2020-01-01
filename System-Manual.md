@@ -12,3 +12,7 @@ The Android app is developed on Android Studio and Android Studio is the IDE tha
 After installing Android Studio, clone the repository using Git commands on the terminal of Android Studio. After cloning, Gradle build should be automatically configured. And the code will be visible on the Android Studio.
 
 You can debug the app using a real Android device or Android emulator of Android Studio once the code is cloned. Simply click the green triangle on the top and select which device you want to use.
+
+## Front-End
+You can use `npm start` after `npm install` and you are good to go! 
+You can also use `npm test` for running the unit tests.
