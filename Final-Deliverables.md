@@ -22,8 +22,3 @@ We have implemented register, login, language selection, proficiency exam, exam 
 #### Exercises with image
 
 #### Recommended reviewers page
-
-
-## Frontend
-
-## Backend
