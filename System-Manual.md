@@ -15,5 +15,7 @@ You can debug the app using a real Android device or Android emulator of Android
 
 ## Front-End
 You can use `npm start` after `npm install` and you are good to go! 
+
 You can also use `npm test` for running the unit tests.
+
 You can also use `npm cosmos` for checking out / trying some of the components individually. (it's like storybook)
