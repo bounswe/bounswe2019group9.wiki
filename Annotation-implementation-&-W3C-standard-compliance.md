@@ -10,26 +10,16 @@ Our Scheme Includes:
 
 |Term|Type|Description|
 |--- |--- |--- |
-|@context|Property|The context that determines the meaning of the JSON as an Annotation.
-              The Annotation MUST have 1 or more @context values and http://www.w3.org/ns/anno.jsonld MUST be one of them. If there is only one value, then it MUST be provided as a string.|
-|id|Property|The identity of the Annotation.
-              An Annotation MUST have exactly 1 IRI that identifies it.|
-|type|Relationship|The type of the Annotation.
-              An Annotation MUST have 1 or more types, and the Annotation class MUST be one of them.|
-|Annotation|Class|The class for Web Annotations.
-              The Annotation class MUST be associated with an Annotation using type.|
-|body|Relationship|The relationship between an Annotation and its Body.
-              There SHOULD be 1 or more body relationships associated with an Annotation but there MAY be 0.|
-|target|Relationship|The relationship between an Annotation and its Target.
-              There MUST be 1 or more target relationships associated with an Annotation.|
-|creator|Relationship|The agent responsible for creating the resource. This may be either a human, an organization or a software agent.
-                There SHOULD be exactly 1 creator relationship for Annotation and Body, but MAY be 0 or more than 1, as the resource's creator may wish to remain anonymous, or multiple agents may have worked together on it. The relationships MAY be associated with other resources.|
-|created|Property|The time at which the resource was created.
-                There SHOULD be exactly 1 created property for Annotation and Body, and MUST NOT be more than 1. The property MAY be associated with other resources. The datetime MUST be a xsd:dateTime with the UTC timezone expressed as "Z".|
-|modified|Property|The time at which the resource was modified, after creation.
-                There MAY be exactly 1 modified property for Annotation and Body, and MUST NOT be more than 1. The property MAY be associated with other resources. The datetime MUST be a xsd:dateTime with the UTC timezone expressed as "Z".|
-|motivation|Relationship|The relationship between an Annotation and a Motivation.
-                There SHOULD be exactly 1 motivation for each Annotation, and MAY be 0 or more than 1.|
+|@context|Property|The context that determines the meaning of the JSON as an Annotation.<br>The Annotation MUST have 1 or more @context values and http://www.w3.org/ns/anno.jsonld MUST be one of them. If there is only one value, then it MUST be provided as a string.|
+|id|Property|The identity of the Annotation.<br>An Annotation MUST have exactly 1 IRI that identifies it.|
+|type|Relationship|The type of the Annotation.<br>An Annotation MUST have 1 or more types, and the Annotation class MUST be one of them.|
+|Annotation|Class|The class for Web Annotations.<br> The Annotation class MUST be associated with an Annotation using type.|
+|body|Relationship|The relationship between an Annotation and its Body.<br>There SHOULD be 1 or more body relationships associated with an Annotation but there MAY be 0.|
+|target|Relationship|The relationship between an Annotation and its Target.<br> There MUST be 1 or more target relationships associated with an Annotation.|
+|creator|Relationship|The agent responsible for creating the resource. This may be either a human, an organization or a software agent.<br> There SHOULD be exactly 1 creator relationship for Annotation and Body, but MAY be 0 or more than 1, as the resource's creator may wish to remain anonymous, or multiple agents may have worked together on it. The relationships MAY be associated with other resources.|
+|created|Property|The time at which the resource was created.<br> There SHOULD be exactly 1 created property for Annotation and Body, and MUST NOT be more than 1. The property MAY be associated with other resources. The datetime MUST be a xsd:dateTime with the UTC timezone expressed as "Z".|
+|modified|Property|The time at which the resource was modified, after creation.<br> There MAY be exactly 1 modified property for Annotation and Body, and MUST NOT be more than 1. The property MAY be associated with other resources. The datetime MUST be a xsd:dateTime with the UTC timezone expressed as "Z".|
+|motivation|Relationship|The relationship between an Annotation and a Motivation.<br> There SHOULD be exactly 1 motivation for each Annotation, and MAY be 0 or more than 1.|
                 
 Motivation field is one of these:
 
@@ -55,27 +45,20 @@ The creator field is as follows:
 
 |Term|Type|Description|
 |--- |--- |--- |
-|id|Property|The IRI that identifies the agent.
-                An Agent SHOULD have exactly 1 IRI that identifies it, and MUST NOT have more than 1.|
-|type|Relationship|The type of the Agent.
-                An Agent SHOULD have 1 or more classes, from those listed below.|
+|id|Property|The IRI that identifies the agent.<br> An Agent SHOULD have exactly 1 IRI that identifies it, and MUST NOT have more than 1.|
+|type|Relationship|The type of the Agent.<br> An Agent SHOULD have 1 or more classes, from those listed below.|
 |Person|Class|The class for a human agent.|
-|name|Property|The name of the agent.
-                Each agent SHOULD have exactly 1 name property, and MAY have 0 or more.|
-|email|Relationship|The email address associated with the agent, using the mailto: IRI scheme [rfc6086].
-                Each agent MAY have 1 or more email addresses.|
+|name|Property|The name of the agent.<br> Each agent SHOULD have exactly 1 name property, and MAY have 0 or more.|
+|email|Relationship|The email address associated with the agent, using the mailto: IRI scheme [rfc6086].<br> Each agent MAY have 1 or more email addresses.|
 
 
 Our body field is always TextualBody
 
 |Term|Type|Description|
 |--- |--- |--- |
-|id|Property|The IRI that identifies the Textual Body.
-                The Body MAY have exactly 1 IRI that identifies it.|
-|type|Relationship|The type of the Textual Body resource.
-                The Body SHOULD have the TextualBody class, and MAY have other classes.|
-|TextualBody|Class|A class assigned to the Body for embedding textual resources within the Annotation.
-                The Body SHOULD have the TextualBody class.|
+|id|Property|The IRI that identifies the Textual Body.<br> The Body MAY have exactly 1 IRI that identifies it.|
+|type|Relationship|The type of the Textual Body resource.<br> The Body SHOULD have the TextualBody class, and MAY have other classes.|
+|TextualBody|Class|A class assigned to the Body for embedding textual resources within the Annotation.<br> The Body SHOULD have the TextualBody class.|
 |value|Property|The character sequence of the content of the Textual Body. There MUST be exactly 1 value property associated with the TextualBody.|
 
 
@@ -83,14 +66,10 @@ Our target field is as follows
 
 |Term|Type|Description|
 |--- |--- |--- |
-|id|Property|The IRI that identifies the Body or Target resource.
-                Bodies or Targets which are External Web Resources MUST have exactly 1 id with the value of the resource's IRI.|
-|format|Property|The format of the Web Resource's content.
-                The Body or Target SHOULD have exactly 1 format associated with it, but MAY have 0 or more. The value of the property SHOULD be the media-type of the format, following the [rfc6838] specification.|
-|type|Relationship|The type of the Body or Target resource.
-                The Body or Target MAY have 1 or more types, and if so, the value SHOULD be drawn from the list of classes below, but MAY come from other vocabularies.|
-|selector|Relationship|The relationship between a Specific Resource and a Selector.
-              There MAY be 0 or more selector relationships associated with a Specific Resource. Multiple Selectors SHOULD select the same content, however some Selectors will not have the same precision as others. Consuming user agents MUST pick one of the described segments, if they are different.|
+|id|Property|The IRI that identifies the Body or Target resource.<br>  Bodies or Targets which are External Web Resources MUST have exactly 1 id with the value of the resource's IRI.|
+|format|Property|The format of the Web Resource's content.<br> The Body or Target SHOULD have exactly 1 format associated with it, but MAY have 0 or more. The value of the property SHOULD be the media-type of the format, following the [rfc6838] specification.|
+|type|Relationship|The type of the Body or Target resource.<br> The Body or Target MAY have 1 or more types, and if so, the value SHOULD be drawn from the list of classes below, but MAY come from other vocabularies.|
+|selector|Relationship|The relationship between a Specific Resource and a Selector.<br> There MAY be 0 or more selector relationships associated with a Specific Resource. Multiple Selectors SHOULD select the same content, however some Selectors will not have the same precision as others. Consuming user agents MUST pick one of the described segments, if they are different.|
 
 The target type can be one of below:
 
@@ -106,8 +85,7 @@ The selector field of the target is as follows:
 |type|Relationship|The class of the Selector.FragmentSelectors MUST have exactly 1 type and the value MUST be FragmentSelector.|
 |FragmentSelector|Class|A resource which describes the Segment through the use of the fragment component of an IRI.|
 |value|Property|The contents of the fragment component of an IRI that describes the Segment. The FragmentSelector MUST have exactly 1 value property.|
-|conformsTo|Relationship|The relationship between the FragmentSelector and the specification that defines the syntax of the IRI fragment in the value property.
-                The Fragment Selector SHOULD have exactly 1 conformsTo link to the specification that defines the syntax of the fragment and MUST NOT have more than 1.|
+|conformsTo|Relationship|The relationship between the FragmentSelector and the specification that defines the syntax of the IRI fragment in the value property.<br> The Fragment Selector SHOULD have exactly 1 conformsTo link to the specification that defines the syntax of the fragment and MUST NOT have more than 1.|
 
 The conformsTo and value fields are as follows:
 
