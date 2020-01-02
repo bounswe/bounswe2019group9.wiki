@@ -1,5 +1,6 @@
 [w3 Annotation Model](https://www.w3.org/TR/annotation-model/)
 
+After 
 The annotation data format that is suggested by Halit is below: 
 
 ```
@@ -50,7 +51,7 @@ The annotation data format that is suggested by Halit is below:
     },
     "motivation": "commenting",
     "target": {
-      "id": "http://example.com/writing1#char=0,10",
+      "id": "http://example.com/writing1",
       "type": "Text",
       "format" : "text/plain",
       "selector": {
