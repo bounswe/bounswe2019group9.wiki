@@ -18,7 +18,7 @@
   * [Simplified Project Plan](https://github.com/bounswe/bounswe2019group9/wiki/Project-Plan-Simplified)
   * [Database Dump](https://github.com/bounswe/bounswe2019group9/wiki/Database-Dump)
   * [Restore Script--TODO--just add link to codebase]()
-  * [Report PDF]()
+  * [Report PDF](https://github.com/bounswe/bounswe2019group9/wiki/Final-Report)
 
 * ### Milestone Report IV
   * [Executive Summary](https://github.com/bounswe/bounswe2019group9/wiki/Executive-Summary-4)
