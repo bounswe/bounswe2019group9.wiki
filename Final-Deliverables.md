@@ -86,3 +86,5 @@ If the source is image, the user/reviewer gets a rectangle selector, which he/sh
 
 #### Chat Page
 Users can view pending chat requests and chat with those who've accepted the requests on the chat page.
+
+
