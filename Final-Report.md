@@ -305,8 +305,6 @@ Text Source:
 
 Our Annotation API endpoints can be found in the API Doc Part of this document.
 
-# API Documentation
-
 # Language Learning Platform REST API Documentation  
 
 # Test Endpoint
